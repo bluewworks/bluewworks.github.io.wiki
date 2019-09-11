@@ -1,0 +1,745 @@
+{{short description|Mathematical operation on two vectors in three-dimensional space}}
+{{About|the cross product of two vectors in three-dimensional Euclidean space}}
+In [[mathematics]], the '''cross product''' or '''vector product''' (occasionally '''directed area product''' to emphasize the geometric significance) is a [[binary operation]] on two [[Euclidean vector|vector]]s in [[three-dimensional space]] <math>\left(\mathbb{R}^3\right)</math> and is denoted by the symbol <math>\times</math>. Given two [[linearly independent vectors]] <math>\mathbf{a}</math> and <math>\mathbf{b}</math>, the cross product, <math>\mathbf{a}\times\mathbf{b}</math> (read "a cross b"), is a vector that is [[perpendicular]] to both <math>\mathbf{a}</math> and <math>\mathbf{b}</math> and thus [[Normal (geometry)|normal]] to the plane containing them. It has many applications in mathematics, [[physics]], [[engineering]], and [[computer programming]]. It should not be confused with the [[dot product]] (projection product).
+
+If two vectors have the same direction (or have the exact opposite direction from one another, i.e. are ''not'' linearly independent) or if either one has zero length, then their cross product is zero. More generally, the magnitude of the product equals the area of a [[parallelogram]] with the vectors for sides; in particular, the magnitude of the product of two perpendicular vectors is the product of their lengths. The cross product is [[anticommutativity|anticommutative]] (i.e., <math>\mathbf{a}\times \mathbf{b} = -\mathbf{b}\times \mathbf{a}</math>) and is [[distributivity|distributive]] over addition (i.e., <math>\mathbf{a}\times (\mathbf{b} + \mathbf{c}) = \mathbf{a}\times\mathbf{b} + \mathbf{a}\times\mathbf{c}</math>). The space <math>\mathbb{R}^3</math> together with the cross product is an [[algebra over a field|algebra over the real numbers]], which is neither [[commutative]] nor [[associative]], but is a [[Lie algebra]] with the cross product being the [[Lie bracket]].
+
+Like the [[dot product]], it depends on the [[metric space|metric]] of Euclidean space, but unlike the dot product, it also depends on a choice of [[orientation (mathematics)|orientation]] or "[[Right-hand rule|handedness]]". The product can be generalized in various ways; it can be made independent of orientation by changing the result to [[pseudovector]], or in arbitrary dimensions the [[exterior algebra|exterior product]] of vectors can be used with a [[bivector]] or [[two-form]] result. Also, using the orientation and metric structure just as for the traditional 3-dimensional cross product, one can in <math>n</math> dimensions take the product of <math>n-1</math> vectors to produce a vector perpendicular to all of them. But if the product is limited to non-trivial binary products with vector results, it exists only in three and [[Seven-dimensional cross product|seven dimensions]].<ref name=Massey2>{{cite journal |title=Cross products of vectors in higher dimensional Euclidean spaces |author=WS Massey |year=1983 |jstor=2323537|quote=If one requires only three basic properties of the cross product ... it turns out that a cross product of vectors exists only in 3-dimensional and 7-dimensional Euclidean space. |pages=697–701 |journal=The American Mathematical Monthly |volume=90 |issue=10 |ref=harv |doi=10.2307/2323537}}</ref> (See [[Cross product#Generalizations|§ Generalizations]], below, for other dimensions.)  
+[[File:Cross product vector.svg|thumb|right|The cross product in respect to a right-handed coordinate system]]
+
+== Definition ==
+[[File:Right hand rule cross product.svg|thumb|Finding the direction of the cross product by the [[right-hand rule]].]]
+
+The cross product of two vectors '''a''' and '''b''' is defined only in three-dimensional space and is denoted by {{nowrap|1='''a''' × '''b'''}}. In [[physics]], sometimes the notation {{nowrap|1='''a''' ∧ '''b'''}} is used,<ref>{{cite book|author1=Jeffreys, H  |author2=Jeffreys, BS|title=Methods of mathematical physics|year=1999|publisher=Cambridge University Press|oclc=41158050}}</ref> though this is avoided in mathematics to avoid confusion with the [[exterior product]].
+
+The cross product {{nowrap|'''a''' × '''b'''}} is defined as a vector '''c''' that is [[perpendicular]] (orthogonal) to both '''a''' and '''b''', with a direction given by the [[right-hand rule]]<!-- this is how first time students, who also use right-hand coordinates, learn --> and a magnitude equal to the area of the [[parallelogram]] that the vectors span.
+
+The cross product is defined by the formula<ref>{{harvnb|Wilson|1901|page=60–61}}</ref><ref name=Cullen>{{cite book |title=Advanced engineering mathematics |author1=Dennis G. Zill |author2=Michael R. Cullen |edition=3rd  |year=2006 |publisher=Jones & Bartlett Learning |url=https://books.google.com/?id=x7uWk8lxVNYC&pg=PA324 |page=324 |chapter=Definition 7.4: Cross product of two vectors |isbn=0-7637-4591-X}}</ref>
+
+:<math>\mathbf{a} \times \mathbf{b} = \left\| \mathbf{a} \right\| \left\| \mathbf{b} \right\| \sin (\theta) \ \mathbf{n}</math>
+
+where ''θ'' is the [[angle]] between '''a''' and '''b''' in the plane containing them (hence, it is between 0° and 180°), ‖'''a'''‖ and ‖'''b'''‖ are the [[Magnitude (vector)|magnitudes]] of vectors '''a''' and '''b''', and '''n''' is a [[unit vector]] [[perpendicular]] to the plane containing '''a''' and '''b''' in the direction given by the right-hand rule (illustrated). If the vectors '''a''' and '''b''' are parallel (i.e., the angle ''θ'' between them is either 0° or 180°), by the above formula, the cross product of '''a''' and '''b''' is the [[zero vector]] '''0'''.
+
+[[File:Cross product.gif|left|thumb|The cross product {{nowrap|'''a''' × '''b'''}} (vertical, in purple) changes as the angle between the vectors '''a''' (blue) and '''b''' (red) changes. The cross product is always orthogonal to both vectors, and has magnitude zero when the vectors are parallel and maximum magnitude ‖'''a'''‖‖'''b'''‖ when they are orthogonal.]]
+
+By convention, the direction of the vector '''n''' is given by the right-hand rule, where one simply points the forefinger of the right hand in the direction of '''a''' and the middle finger in the direction of '''b'''. Then, the vector '''n''' is coming out of the thumb (see the adjacent picture). Using this rule implies that the cross product is [[Anticommutativity|anti-commutative]], i.e., {{nowrap|1='''b''' × '''a''' = −('''a''' × '''b''')}}. By pointing the forefinger toward '''b''' first, and then pointing the middle finger toward '''a''', the thumb will be forced in the opposite direction, reversing the sign of the product vector.
+
+Using the cross product requires the handedness of the coordinate system to be taken into account (as explicit in the definition above). If a [[Cartesian coordinate system#Orientation and handedness|left-handed coordinate system]] is used, the direction of the vector '''n''' is given by the left-hand rule and points in the opposite direction.
+
+This, however, creates a problem because transforming from one arbitrary reference system to another (e.g., a mirror image transformation from a right-handed to a left-handed coordinate system), should not change the direction of '''n'''. The problem is clarified by realizing that the cross product of two vectors is not a (true) vector, but rather a ''[[pseudovector]]''.  See [[Cross product#Cross product and handedness|cross product and handedness]] for more detail.
+
+== Names ==
+[[File:Sarrus rule.svg|upright=1.25|thumb|right|According to [[Sarrus's rule]], the [[determinant]] of a 3×3 matrix involves multiplications between matrix elements identified by crossed diagonals]]
+
+In 1881, [[Josiah Willard Gibbs]], and independently [[Oliver Heaviside]], introduced both the [[dot product]] and the cross product using a period ({{nowrap|1='''a''' . '''b'''}}) and an "x" ({{nowrap|1='''a''' x '''b'''}}), respectively, to denote them.<ref name=ucd>[https://www.math.ucdavis.edu/~temple/MAT21D/SUPPLEMENTARY-ARTICLES/Crowe_History-of-Vectors.pdf ''A History of Vector Analysis'' by Michael J. Crowe], Math. UC Davis</ref>
+
+In 1877, to emphasize the fact that the result of a dot product is a [[scalar (mathematics)|scalar]] while the result of a cross product is a [[Euclidean vector|vector]], [[William Kingdon Clifford]] coined the alternative names '''scalar product''' and '''vector product''' for the two operations.<ref name=ucd/> These alternative names are still widely used in the literature.
+
+Both the cross notation ({{nowrap|1='''a''' × '''b'''}}) and the name '''cross product''' were possibly inspired by the fact that each [[scalar component]] of {{nowrap|1='''a''' × '''b'''}} is computed by multiplying non-corresponding components of '''a''' and '''b'''. Conversely, a dot product {{nowrap|1='''a''' ⋅ '''b'''}} involves multiplications between corresponding components of '''a''' and '''b'''. As explained [[#Matrix notation|below]], the cross product can be expressed in the form of a [[determinant]] of a special {{nowrap|3 × 3}} matrix. According to [[Sarrus's rule]], this involves multiplications between matrix elements identified by crossed diagonals.
+
+==Computing the cross product==
+
+===Coordinate notation===
+[[File:3D Vector.svg|300px|thumb|right|[[Standard basis]] vectors ('''i''', '''j''', '''k''', also denoted '''e'''<sub>1</sub>, '''e'''<sub>2</sub>, '''e'''<sub>3</sub>) and [[vector component]]s of '''a''' ('''a'''<sub>x</sub>, '''a'''<sub>y</sub>, '''a'''<sub>z</sub>, also denoted '''a'''<sub>1</sub>, '''a'''<sub>2</sub>, '''a'''<sub>3</sub>)]]
+The [[standard basis]] vectors '''i''', '''j''', and '''k''' satisfy the following equalities in a right hand coordinate system:
+:<math>\begin{align}
+ \mathbf{\color{ProcessBlue}{i}}\times\mathbf{\color{red}{j}} &= \mathbf{\color{Dandelion}{k}}\\
+  \mathbf{\color{red}{j}}\times\mathbf{\color{Dandelion}{k}} &= \mathbf{\color{ProcessBlue}{i}}\\
+  \mathbf{\color{Dandelion}{k}}\times\mathbf{\color{ProcessBlue}{i}} &= \mathbf{\color{red}{j}}
+\end{align}</math>
+
+which imply, by the [[anticommutativity]] of the cross product, that 
+:<math>\begin{align}
+\mathbf{{\color{red}{j}}\times {\color{ProcessBlue}{i}}} &= -\mathbf{\color{Dandelion}{k}}\\
+ \mathbf{{\color{Dandelion}{k}}\times {\color{red}{j}}} &= -\mathbf{\color{ProcessBlue}{i}}\\
+ \mathbf{{\color{ProcessBlue}{i}}\times {\color{Dandelion}{k}}} &= -\mathbf{\color{red}{j}}
+ 
+\end{align}</math>
+
+The anticommutativity of the cross product also implies that
+:<math>\mathbf{\color{ProcessBlue}{i}}\times\mathbf{\color{ProcessBlue}{i}} = \mathbf{\color{red}{j}}\times\mathbf{\color{red}{j}} = \mathbf{\color{Dandelion}{k}}\times\mathbf{\color{Dandelion}{k}} = \mathbf{0}</math> (the [[zero vector]]).
+
+These equalities, together with the [[distributivity]] and [[linearity]] of the cross product (but both do not follow easily from the definition given above), are sufficient to determine the cross product of any two vectors '''a''' and '''b'''. Each vector can be defined as the sum of three orthogonal components parallel to the standard basis vectors:
+:<math>\begin{align}
+  \mathbf{a} &= a_1\mathbf{\color{ProcessBlue}{i}} + a_2\mathbf{\color{red}{j}} + a_3\mathbf{\color{Dandelion}{k}} \\
+  \mathbf{b} &= b_1\mathbf{\color{ProcessBlue}{i}} + b_2\mathbf{\color{red}{j}} + b_3\mathbf{\color{Dandelion}{k}}
+\end{align}</math>
+
+Their cross product {{nowrap|1='''a''' × '''b'''}} can be expanded using distributivity:
+:<math> \begin{align}
+ \mathbf{a}\times\mathbf{b} = {} &(a_1\mathbf{\color{ProcessBlue}{i}} + a_2\mathbf{\color{red}{j}} + a_3\mathbf{\color{Dandelion}{k}}) \times (b_1\mathbf{\color{ProcessBlue}{i}} + b_2\mathbf{\color{red}{j}} + b_3\mathbf{\color{Dandelion}{k}})\\
+                            = {} &a_1b_1(\mathbf{\color{ProcessBlue}{i}} \times \mathbf{\color{ProcessBlue}{i}}) + a_1b_2(\mathbf{\color{ProcessBlue}{i}} \times \mathbf{\color{red}{j}}) + a_1b_3(\mathbf{\color{ProcessBlue}{i}} \times \mathbf{\color{Dandelion}{k}}) + {}\\
+                                 &a_2b_1(\mathbf{\color{red}{j}} \times \mathbf{\color{ProcessBlue}{i}}) + a_2b_2(\mathbf{\color{red}{j}} \times \mathbf{\color{red}{j}}) + a_2b_3(\mathbf{\color{red}{j}} \times \mathbf{\color{Dandelion}{k}}) + {}\\
+                                 &a_3b_1(\mathbf{\color{Dandelion}{k}} \times \mathbf{\color{ProcessBlue}{i}}) + a_3b_2(\mathbf{\color{Dandelion}{k}} \times \mathbf{\color{red}{j}}) + a_3b_3(\mathbf{\color{Dandelion}{k}} \times \mathbf{\color{Dandelion}{k}})\\
+\end{align}</math>
+
+This can be interpreted as the decomposition of {{nowrap|1='''a''' × '''b'''}} into the sum of nine simpler cross products involving vectors aligned with '''i''', '''j''', or '''k'''. Each one of these nine cross products operates on two vectors that are easy to handle as they are either parallel or orthogonal to each other. From this decomposition, by using the above-mentioned [[#Coordinate notation|equalities]] and collecting similar terms, we obtain{{Clarify|reason=It isn't clear where negations at the zeroes are coming from. Please, clarify this.|date=March 2019}}:
+:<math>\begin{align}
+ \mathbf{a}\times\mathbf{b} = {} &- a_1b_1\mathbf{0} + a_1b_2\mathbf{\color{Dandelion}{k}} - a_1b_3\mathbf{\color{red}{j}} \\
+                                 &- a_2b_1\mathbf{\color{Dandelion}{k}} - a_2b_2\mathbf{0} + a_2b_3\mathbf{\color{ProcessBlue}{i}} \\
+                                 &+ a_3b_1\mathbf{\color{red}{j}} - a_3b_2\mathbf{\color{ProcessBlue}{i}} - a_3b_3\mathbf{0} \\
+                            = {} &(a_2b_3 - a_3b_2)\mathbf{\color{ProcessBlue}{i}} + (a_3b_1 - a_1b_3)\mathbf{\color{red}{j}} + (a_1b_2 - a_2b_1)\mathbf{\color{Dandelion}{k}}\\
+\end{align}</math>
+
+meaning that the three [[scalar component]]s of the resulting vector '''s''' = ''s''<sub>1</sub>'''i''' + ''s''<sub>2</sub>'''j''' + ''s''<sub>3</sub>'''k''' = {{nowrap|1='''a''' × '''b'''}} are
+:<math>\begin{align}
+  s_1 &= a_2b_3-a_3b_2\\
+  s_2 &= a_3b_1-a_1b_3\\
+  s_3 &= a_1b_2-a_2b_1
+\end{align}</math>
+
+Using [[column vector]]s, we can represent the same result as follows:
+:<math>\begin{pmatrix}s_1\\s_2\\s_3\end{pmatrix}=\begin{pmatrix}a_2b_3-a_3b_2\\a_3b_1-a_1b_3\\a_1b_2-a_2b_1\end{pmatrix}</math>
+
+===Matrix notation===
+[[File:Sarrus rule cross product.svg|thumb|Use of Sarrus's rule to find the cross product of '''a''' and '''b''']]
+The cross product can also be expressed as the [[formal calculation|formal]] [[determinant]]:<ref group="note">Here, "formal" means that this notation has the form of a determinant, but does not strictly adhere to the definition; it is a mnemonic used to remember the expansion of the cross product.</ref>
+
+:<math>\mathbf{a\times b} = \begin{vmatrix}
+  \mathbf{i}&\mathbf{j}&\mathbf{k}\\
+  a_1&a_2&a_3\\
+  b_1&b_2&b_3\\
+\end{vmatrix}</math>
+
+This determinant can be computed using [[Rule of Sarrus|Sarrus's rule]] or [[cofactor expansion]]. Using Sarrus's rule, it expands to
+:<math>\begin{align}
+  \mathbf{a\times b} &=(a_2b_3\mathbf{i}+a_3b_1\mathbf{j}+a_1b_2\mathbf{k}) - (a_3b_2\mathbf{i}+a_1b_3\mathbf{j}+a_2b_1\mathbf{k})\\
+                     &=(a_2b_3 - a_3b_2)\mathbf{i} +(a_3b_1 - a_1b_3)\mathbf{j} +(a_1b_2 - a_2b_1)\mathbf{k}. 
+\end{align}</math>
+
+Using [[Minor (linear algebra)|cofactor]] expansion along the first row instead, it expands to<ref name=Cullen2>{{cite book |title=''cited work'' |url=https://books.google.com/?id=x7uWk8lxVNYC&pg=PA321 |page=321 |chapter= Equation 7: '''a''' × '''b''' as sum of determinants |isbn=0-7637-4591-X |author1=Dennis G. Zill |author2=Michael R. Cullen |publisher=Jones & Bartlett Learning |year=2006}}</ref>
+:<math>\begin{align}
+\mathbf{a\times b} &=
+  \begin{vmatrix}
+    a_2&a_3\\
+    b_2&b_3
+  \end{vmatrix}\mathbf{i} -
+  \begin{vmatrix}
+     a_1&a_3\\
+     b_1&b_3
+  \end{vmatrix}\mathbf{j} +
+  \begin{vmatrix}
+    a_1&a_2\\
+    b_1&b_2
+  \end{vmatrix}\mathbf{k} \\
+
+ &=(a_2b_3 - a_3b_2)\mathbf{i} -(a_1b_3 - a_3b_1)\mathbf{j} +(a_1b_2 - a_2b_1)\mathbf{k},
+\end{align}</math>
+which gives the components of the resulting vector directly.
+
+== Properties ==
+
+=== Geometric meaning ===
+{{See also|Triple product}}
+[[File:Cross product parallelogram.svg|right|thumb|Figure 1. The area of a parallelogram as the magnitude of a cross product]]
+[[File:Parallelepiped volume.svg|right|thumb|240px|Figure 2. Three vectors defining a parallelepiped]]
+
+The [[Euclidean norm|magnitude]] of the cross product can be interpreted as the positive [[area]] of the [[parallelogram]] having '''a''' and '''b''' as sides (see Figure 1):
+
+:<math> \left\| \mathbf{a} \times \mathbf{b} \right\| = \left\| \mathbf{a} \right\| \left\| \mathbf{b} \right\| \sin \theta .</math>
+
+Indeed, one can also compute the volume ''V'' of a [[parallelepiped]] having '''a''', '''b''' and '''c''' as edges by using a combination of a cross product and a dot product, called [[scalar triple product]] (see Figure 2):
+
+:<math>
+  \mathbf{a}\cdot(\mathbf{b}\times \mathbf{c})=
+  \mathbf{b}\cdot(\mathbf{c}\times \mathbf{a})=
+  \mathbf{c}\cdot(\mathbf{a}\times \mathbf{b}).
+</math>
+
+Since the result of the scalar triple product may be negative, the volume of the parallelepiped is given by its absolute value. For instance,
+
+:<math>V = |\mathbf{a} \cdot (\mathbf{b} \times \mathbf{c})|.</math>
+
+Because the magnitude of the cross product goes by the sine of the angle between its arguments, the cross product can be thought of as a measure of ''perpendicularity'' in the same way that the [[dot product]] is a measure of ''parallelism''. Given two [[unit vectors]], their cross product has a magnitude of 1 if the two are perpendicular and a magnitude of zero if the two are parallel. The dot product of two unit vectors behaves just oppositely: it is zero when the unit vectors are perpendicular and 1 if the unit vectors are parallel.
+
+Unit vectors enable two convenient identities: the dot product of two unit vectors yields the cosine (which may be positive or negative) of the angle between the two unit vectors. The magnitude of the cross product of the two unit vectors yields the sine (which will always be positive).
+
+=== Algebraic properties ===
+
+[[File:Cross product scalar multiplication.svg|350px|thumb|Cross product scalar multiplication. '''Left:''' Decomposition of '''b''' into components parallel and perpendicular to '''a'''. Right: Scaling of the perpendicular components by a positive real number ''r'' (if negative, '''b''' and the cross product are reversed).]]
+
+[[File:Cross product distributivity.svg|350px|thumb|Cross product distributivity over vector addition. '''Left:''' The vectors '''b''' and '''c''' are resolved into parallel and perpendicular components to '''a'''. '''Right:''' The parallel components vanish in the cross product, only the perpendicular components shown in the plane perpendicular to '''a''' remain.<ref>{{cite book|title=Vector Analysis|author1=M. R. Spiegel |author2=S. Lipschutz |author3=D. Spellman |series=Schaum's outlines|year=2009|page=29|publisher=McGraw Hill|isbn=978-0-07-161545-7}}</ref>]]
+
+[[File:Cross product triple.svg|thumb|350px|The two nonequivalent triple cross products of three vectors '''a''', '''b''', '''c'''. In each case, two vectors define a plane, the other is out of the plane and can be split into parallel and perpendicular components to the cross product of the vectors defining the plane. These components can be found by [[vector projection]] and [[vector rejection|rejection]]. The triple product is in the plane and is rotated as shown.]]
+
+If the cross product of two vectors is the zero vector (i.e. {{nowrap|1='''a''' × '''b''' = '''0'''}}), then either one or both of the inputs is the zero vector, ({{nowrap|1='''a''' = '''0'''}} or {{nowrap|1='''b''' = '''0'''}}) or else they are parallel or antiparallel ({{nowrap|'''a''' ∥ '''b'''}}) so that the sine of the angle between them is zero ({{nowrap|1=''θ'' = 0°}} or {{nowrap|1=''θ'' = 180°}} and {{nowrap|1=sin''θ'' = 0}}).
+
+The self cross product of a vector is the zero vector:
+:<math>\mathbf{a} \times \mathbf{a} = \mathbf{0}</math>
+The cross product is [[anticommutativity|anticommutative]],
+:<math>\mathbf{a} \times \mathbf{b} = -(\mathbf{b} \times \mathbf{a}),</math>
+[[distributive property|distributive]] over addition,
+: <math>\mathbf{a} \times (\mathbf{b} + \mathbf{c}) = (\mathbf{a} \times \mathbf{b}) + (\mathbf{a} \times \mathbf{c}),</math>
+and compatible with scalar multiplication so that
+:<math>(r\mathbf{a}) \times \mathbf{b} = \mathbf{a} \times (r\mathbf{b}) = r(\mathbf{a} \times \mathbf{b}).</math>
+
+It is not [[associative]], but satisfies the [[Jacobi identity]]:
+:<math>\mathbf{a} \times (\mathbf{b} \times \mathbf{c}) + \mathbf{b} \times (\mathbf{c} \times \mathbf{a}) + \mathbf{c} \times (\mathbf{a} \times \mathbf{b}) = \mathbf{0}.</math>
+Distributivity, linearity and Jacobi identity show that the '''R'''<sup>3</sup> [[Euclidean space#Real coordinate space|vector space]] together with vector addition and the cross product forms a [[Lie algebra]], the Lie algebra of the real [[orthogonal group]] in 3 dimensions, [[SO(3)]].
+The cross product does not obey the [[cancellation law]]: that is, {{nowrap|1='''a''' × '''b''' = '''a''' × '''c'''}} with {{nowrap|'''a''' ≠ '''0'''}} does not imply {{nowrap|1='''b''' = '''c'''}}, but only that:
+:<math> \begin{align}
+  \mathbf{0} &= (\mathbf{a} \times \mathbf{b}) - (\mathbf{a} \times \mathbf{c})\\
+             &= \mathbf{a} \times (\mathbf{b} - \mathbf{c}).\\
+\end{align}</math>
+
+This can be the case where '''b''' and '''c''' cancel, but additionally where '''a''' and {{nowrap|'''b''' − '''c'''}} are parallel; that is, they are related by a scale factor ''t'', leading to:
+:<math>\mathbf{c} = \mathbf{b} + t\mathbf{a},</math>
+for some scalar ''t''.
+
+If, in addition to {{nowrap|1='''a''' × '''b''' = '''a''' × '''c'''}} and {{nowrap|'''a''' ≠ '''0'''}} as above, it is the case that {{nowrap|1='''a''' ⋅ '''b''' = '''a''' ⋅ '''c'''}} then
+:<math>\begin{align}
+  \mathbf{a} \times (\mathbf{b} - \mathbf{c}) &= \mathbf{0} \\
+   \mathbf{a} \cdot (\mathbf{b} - \mathbf{c}) &= 0,
+\end{align}</math>
+As {{nowrap|1='''b''' − '''c'''}} cannot be simultaneously parallel (for the cross product to be '''0''') and perpendicular (for the dot product to be 0) to '''a''', it must be the case that '''b''' and '''c''' cancel: {{nowrap|1='''b''' = '''c'''}}.
+
+From the geometrical definition, the cross product is invariant under proper [[Rotation (mathematics)|rotations]] about the axis defined by {{nowrap|'''a''' × '''b'''}}. In formulae:
+:<math>(R\mathbf{a}) \times (R\mathbf{b}) = R(\mathbf{a} \times \mathbf{b})</math>, where <math>R</math> is a [[rotation matrix]] with <math>\det(R)=1</math>.
+
+More generally, the cross product obeys the following identity under [[matrix (math)|matrix]] transformations:
+:<math>(M\mathbf{a}) \times (M\mathbf{b}) = (\det M) \left(M^{-1}\right)^\mathrm{T}(\mathbf{a} \times \mathbf{b}) = \operatorname{cof} M (\mathbf{a} \times \mathbf{b}) </math>
+where <math>M</math> is a 3-by-3 [[matrix (math)|matrix]] and <math>\left(M^{-1}\right)^\mathrm{T}</math> is the [[transpose]] of the [[inverse matrix|inverse]] and <math>\operatorname{cof}</math> is the cofactor matrix. It can be readily seen how this formula reduces to the former one if <math>M</math> is a rotation matrix.
+
+The cross product of two vectors lies in the [[null space]] of the {{nowrap|2 × 3}} matrix with the vectors as rows:
+:<math>\mathbf{a} \times \mathbf{b} \in NS\left(\begin{bmatrix}\mathbf{a} \\ \mathbf{b}\end{bmatrix}\right).</math>
+For the sum of two cross products, the following identity holds:
+:<math>\mathbf{a} \times \mathbf{b} + \mathbf{c} \times \mathbf{d} = (\mathbf{a} - \mathbf{c}) \times (\mathbf{b} - \mathbf{d}) + \mathbf{a} \times \mathbf{d} + \mathbf{c} \times \mathbf{b}.</math>
+
+=== Differentiation ===
+{{Main|Vector-valued_function#Derivative_and_vector_multiplication|l1=Vector-valued function § Derivative and vector multiplication}}
+
+The [[product rule]] of differential calculus applies to any bilinear operation, and therefore also to the cross product:
+:<math>\frac{d}{dt}(\mathbf{a} \times \mathbf{b}) = \frac{d\mathbf{a}}{dt} \times \mathbf{b} + \mathbf{a} \times \frac{d\mathbf{b}}{dt} ,</math>
+
+where '''a''' and '''b''' are vectors that depend on the real variable ''t''.
+
+=== Triple product expansion ===
+{{Main|Triple product}}
+
+The cross product is used in both forms of the triple product. The [[scalar triple product]] of three vectors is defined as
+
+:<math>\mathbf{a} \cdot (\mathbf{b} \times \mathbf{c}), </math>
+
+It is the signed volume of the [[parallelepiped]] with edges '''a''', '''b''' and '''c''' and as such the vectors can be used in any order that's an [[even permutation]] of the above ordering. The following therefore are equal:
+
+:<math>\mathbf{a} \cdot (\mathbf{b} \times \mathbf{c}) = \mathbf{b} \cdot (\mathbf{c} \times \mathbf{a}) = \mathbf{c} \cdot (\mathbf{a} \times \mathbf{b}), </math>
+
+The [[vector triple product]] is the cross product of a vector with the result of another cross product, and is related to the dot product by the following formula
+
+:<math>\mathbf{a} \times (\mathbf{b} \times \mathbf{c}) = \mathbf{b}(\mathbf{a} \cdot \mathbf{c}) - \mathbf{c}(\mathbf{a} \cdot \mathbf{b}).</math>
+
+The [[mnemonic]] "BAC minus CAB" is used to remember the order of the vectors in the right hand member. This formula is used in [[physics]] to simplify vector calculations. A special case, regarding [[gradient]]s and useful in [[vector calculus]], is
+:<math>\begin{align}
+  \nabla \times (\nabla \times \mathbf{f}) &= \nabla (\nabla \cdot \mathbf{f} ) - (\nabla \cdot \nabla) \mathbf{f} \\
+                                           &= \nabla (\nabla \cdot \mathbf{f} ) - \nabla^2 \mathbf{f},\\
+\end{align}</math>
+
+where ∇<sup>2</sup> is the [[vector Laplacian]] operator.
+
+Other identities relate the cross product to the scalar triple product:
+:<math>\begin{align}
+(\mathbf{a}\times \mathbf{b})\times (\mathbf{a}\times \mathbf{c}) &= (\mathbf{a}\cdot(\mathbf{b}\times \mathbf{c})) \mathbf{a} \\
+(\mathbf{a}\times \mathbf{b})\cdot(\mathbf{c}\times \mathbf{d}) &= \mathbf{b}^\mathrm{T} \left( \left( \mathbf{c}^\mathrm{T} \mathbf{a}\right)I - \mathbf{c} \mathbf{a}^\mathrm{T} \right) \mathbf{d}\\ &= (\mathbf{a}\cdot \mathbf{c})(\mathbf{b}\cdot \mathbf{d})-(\mathbf{a}\cdot \mathbf{d}) (\mathbf{b}\cdot \mathbf{c})
+\end{align}</math>
+
+where ''I'' is the identity matrix.
+
+===Alternative formulation===
+The cross product and the dot product are related by:
+:<math> \left\| \mathbf{a} \times \mathbf{b} \right\| ^2  = \left\| \mathbf{a}\right\|^2  \left\|\mathbf{b}\right\|^2 - (\mathbf{a} \cdot \mathbf{b})^2 .</math>
+
+The right-hand side is the [[Gramian matrix|Gram determinant]] of '''a''' and '''b''', the square of the area of the parallelogram defined by the vectors. This condition determines the magnitude of the cross product. Namely, since the dot product is defined, in terms of the angle ''θ'' between the two vectors, as:
+
+:<math> \mathbf{a \cdot b} = \left\| \mathbf a \right\| \left\| \mathbf b \right\| \cos \theta , </math>
+
+the above given relationship can be rewritten as follows:
+
+:<math>  \left\| \mathbf{a \times b} \right\|^2 = \left\| \mathbf{a} \right\| ^2 \left\| \mathbf{b}\right \| ^2 \left(1-\cos^2 \theta \right) .</math>
+
+Invoking the [[Pythagorean trigonometric identity]] one obtains:
+:<math> \left\| \mathbf{a} \times \mathbf{b} \right\| = \left\| \mathbf{a} \right\| \left\| \mathbf{b} \right\| \left| \sin \theta \right| ,</math>
+
+which is the magnitude of the cross product expressed in terms of ''θ'', equal to the area of the parallelogram defined by '''a''' and '''b''' (see [[#Definition|definition]] above).
+
+The combination of this requirement and the property that the cross product be orthogonal to its constituents '''a''' and '''b''' provides an alternative definition of the cross product.<ref name=Massey>{{cite journal |title=Cross products of vectors in higher dimensional Euclidean spaces |author=WS Massey |journal=The American Mathematical Monthly |volume=90 |date=Dec 1983 |pages=697–701 |issue=10 |doi=10.2307/2323537 |publisher=The American Mathematical Monthly, Vol. 90, No. 10 |ref=harv |jstor=2323537}}</ref>
+
+===Lagrange's identity===
+The relation:
+:<math>
+  \left\| \mathbf{a} \times \mathbf{b} \right\|^2 \equiv
+  \det \begin{bmatrix}
+    \mathbf{a} \cdot \mathbf{a} & \mathbf{a} \cdot \mathbf{b} \\
+    \mathbf{a} \cdot \mathbf{b}  & \mathbf{b} \cdot \mathbf{b}\\
+  \end{bmatrix} \equiv
+  \left\| \mathbf{a} \right\| ^2  \left\| \mathbf{b} \right\| ^2 - (\mathbf{a} \cdot \mathbf{b})^2 .
+</math>
+
+can be compared with another relation involving the right-hand side, namely [[Lagrange's identity]] expressed as:<ref name=Boichenko>{{cite book |title=Dimension theory for ordinary differential equations |author1=Vladimir A. Boichenko |author2=Gennadiĭ Alekseevich Leonov |author3=Volker Reitmann |url=https://books.google.com/?id=9bN1-b_dSYsC&pg=PA26 |page=26 |isbn=3-519-00437-2 |year=2005 |publisher=Vieweg+Teubner Verlag}}</ref>
+
+:<math>
+  \sum_{1 \le i < j \le n} \left( a_ib_j - a_jb_i \right)^2 \equiv
+  \left\| \mathbf a \right\|^2 \left\| \mathbf b \right\|^2 - ( \mathbf{a \cdot b } )^2\ ,
+</math>
+
+where '''a''' and '''b''' may be ''n''-dimensional vectors. This also shows that the [[Riemannian volume form]] for surfaces is exactly the [[Volume form|surface element]] from vector calculus. In the case where {{nowrap|1=''n'' = 3}}, combining these two equations results in the expression for the magnitude of the cross product in terms of its components:<ref name=Lounesto1>{{cite book |url=https://books.google.com/?id=kOsybQWDK4oC&pg=PA94&dq=%22which+in+coordinate+form+means+Lagrange%27s+identity%22&cd=1#v=onepage&q=%22which%20in%20coordinate%20form%20means%20Lagrange%27s%20identity%22 |author=Pertti Lounesto |page=94 |title=Clifford algebras and spinors |isbn=0-521-00551-5 |edition=2nd |publisher=Cambridge University Press |year=2001}}</ref>
+ 
+:<math>\begin{align}
+           &\left\|\mathbf{a} \times \mathbf{b}\right\|^2 \equiv \sum_{1 \le i < j \le 3}\left(a_ib_j - a_jb_i \right)^2 \\
+  \equiv{} &\left(a_1b_2 - b_1a_2\right)^2 + \left(a_2b_3 - a_3b_2\right)^2 + \left(a_3b_1 - a_1b_3\right)^2 \ .
+\end{align}</math>
+
+The same result is found directly using the components of the cross product found from:
+:<math>\mathbf{a} \times \mathbf{b} \equiv \det \begin{bmatrix}
+  \mathbf{i} & \mathbf{j} & \mathbf{k} \\
+  a_1 & a_2 & a_3 \\
+  b_1 & b_2 & b_3 \\
+\end{bmatrix}.</math>
+
+In '''R'''<sup>3</sup>, Lagrange's equation is a special case of the multiplicativity {{nowrap|1={{abs|'''vw'''}} = {{abs|'''v'''}}{{abs|'''w'''}}}} of the norm in the [[Quaternion#Algebraic properties|quaternion algebra]].
+
+It is a special case of another formula, also sometimes called Lagrange's identity, which is the three dimensional case of the [[Binet–Cauchy identity]]:<ref name=Liu/><ref name=Weisstein>by {{cite book |author=Eric W. Weisstein |chapter=Binet-Cauchy identity |title=CRC concise encyclopedia of mathematics |url=https://books.google.com/?id=8LmCzWQYh_UC&pg=PA228 |page=228 |isbn=1-58488-347-2 |edition=2nd |year=2003 |publisher=CRC Press}}</ref>
+
+:<math>
+  (\mathbf{a} \times \mathbf{b}) \cdot (\mathbf{c} \times \mathbf{d}) \equiv
+  (\mathbf{a} \cdot \mathbf{c})(\mathbf{b} \cdot \mathbf{d}) - (\mathbf{a} \cdot \mathbf{d})(\mathbf{b} \cdot \mathbf{c}).
+</math>
+
+If {{nowrap|1='''a''' = '''c'''}} and {{nowrap|1='''b''' = '''d'''}} this simplifies to the formula above.
+
+===Infinitesimal generators of rotations===
+The cross product conveniently describes the infinitesimal generators of [[rotation (mathematics)|rotation]]s in '''R'''<sup>3</sup>. Specifically, if '''n''' is a unit vector in '''R'''<sup>3</sup> and ''R''(''φ'', '''n''') denotes a rotation about the axis through the origin specified by '''n''', with angle φ (measured in radians, counterclockwise when viewed from the tip of '''n'''), then
+:<math>\left.{d\over d\phi} \right|_{\phi=0} R(\phi,\boldsymbol{n}) \boldsymbol{x} = \boldsymbol{n} \times \boldsymbol{x}</math>
+for every vector '''x''' in '''R'''<sup>3</sup>. The cross product with '''n''' therefore describes the infinitesimal generator of the rotations about '''n'''. These infinitesimal generators form the [[Lie algebra]] '''so'''(3) of the [[rotation group SO(3)]], and we obtain the result that the Lie algebra '''R'''<sup>3</sup> with cross product is isomorphic to the Lie algebra '''so'''(3).
+
+== Alternative ways to compute the cross product ==
+
+=== Conversion to matrix multiplication ===
+The vector cross product also can be expressed as the product of a [[skew-symmetric matrix]] and a vector:<ref name=Liu>{{cite journal |title=Hadamard, Khatri-Rao, Kronecker and other matrix products |journal=Int J Information and systems sciences |volume=4 |pages=160–177 |year=2008 |publisher=Institute for scientific computing and education |url=http://www.math.ualberta.ca/ijiss/SS-Volume-4-2008/No-1-08/SS-08-01-17.pdf |author1=Shuangzhe Liu |author2=Gõtz Trenkler |issue=1 |ref=harv}}</ref>
+:<math>\mathbf{a} \times \mathbf{b} = [\mathbf{a}]_{\times} \mathbf{b} = \begin{bmatrix}\,0&\!-a_3&\,\,a_2\\ \,\,a_3&0&\!-a_1\\-a_2&\,\,a_1&\,0\end{bmatrix}\begin{bmatrix}b_1\\b_2\\b_3\end{bmatrix}</math>
+:<math>\mathbf{a} \times \mathbf{b} = [\mathbf{b}]_{\times}^\mathrm T \mathbf{a} = \begin{bmatrix}\,0&\,\,b_3&\!-b_2\\ -b_3&0&\,\,b_1\\\,\,b_2&\!-b_1&\,0\end{bmatrix}\begin{bmatrix}a_1\\a_2\\a_3\end{bmatrix} ,</math>
+
+where superscript <sup>T</sup> refers to the [[transpose]] operation, and ['''a''']<sub>×</sub> is defined by:
+
+:<math>[\mathbf{a}]_{\times} \stackrel{\rm def}{=} \begin{bmatrix}\,\,0&\!-a_3&\,\,\,a_2\\\,\,\,a_3&0&\!-a_1\\\!-a_2&\,\,a_1&\,\,0\end{bmatrix}.</math>
+
+The columns ['''a''']<sub>×,i</sub> of the skew-symmetric matrix for a vector '''a''' can be also obtained by calculating the cross product with [[unit vectors]], i.e.:
+
+:<math>[\mathbf{a}]_{\times, i} = \mathbf{a} \times \mathbf{\hat{e}_i}, \; i\in \{1,2,3\} </math>
+
+or
+
+:<math>[\mathbf{a}]_{\times} = \sum_{i=1}^3(\mathbf{a} \times \mathbf{\hat{e}_i})\otimes\mathbf{\hat{e}_i},</math>
+
+where <math>\otimes</math> is the [[outer product]] operator.
+
+Also, if '''a''' is itself expressed as a cross product:
+
+:<math>\mathbf{a} = \mathbf{c} \times \mathbf{d}</math>
+
+then
+
+:<math>[\mathbf{a}]_{\times} = \mathbf{d}\mathbf{c}^\mathrm{T}- \mathbf{c}\mathbf{d}^\mathrm{T} .</math>
+
+:{| class="toccolours collapsible collapsed" width="60%" style="text-align:left"
+!Proof by substitution
+|-
+|Evaluation of the cross product gives
+:<math> \mathbf{a} = \mathbf{c} \times \mathbf{d} = \begin{pmatrix} 
+c_2 d_3 - c_3 d_2 \\
+c_3 d_1 - c_1 d_3 \\
+c_1 d_2 - c_2 d_1 \end{pmatrix}
+</math>
+Hence, the left hand side equals
+:<math> [\mathbf{a}]_{\times} = \begin{bmatrix} 
+        0         & c_2 d_1 - c_1 d_2 & c_3 d_1 - c_1 d_3 \\
+c_1 d_2 - c_2 d_1 &         0         & c_3 d_2 - c_2 d_3 \\
+c_1 d_3 - c_3 d_1 & c_2 d_3 - c_3 d_2 &         0 \end{bmatrix}
+</math>
+Now, for the right hand side,
+:<math> \mathbf{c} \mathbf{d}^{\mathrm T} = \begin{bmatrix}
+c_1 d_1 & c_1 d_2 & c_1 d_3 \\
+c_2 d_1 & c_2 d_2 & c_2 d_3 \\
+c_3 d_1 & c_3 d_2 & c_3 d_3 \end{bmatrix}
+</math>
+And its transpose is
+:<math> \mathbf{d} \mathbf{c}^{\mathrm T} = \begin{bmatrix}
+c_1 d_1 & c_2 d_1 & c_3 d_1 \\
+c_1 d_2 & c_2 d_2 & c_3 d_2 \\
+c_1 d_3 & c_2 d_3 & c_3 d_3 \end{bmatrix}
+</math>
+Evaluation of the right hand side gives
+:<math> \mathbf{d} \mathbf{c}^{\mathrm T} - 
+\mathbf{c} \mathbf{d}^{\mathrm T} = \begin{bmatrix} 
+0 & c_2 d_1 - c_1 d_2 & c_3 d_1 - c_1 d_3 \\
+ c_1 d_2 - c_2 d_1 & 0 & c_3 d_2 - c_2 d_3 \\
+c_1 d_3 - c_3 d_1 & c_2 d_3 - c_3 d_2 & 0 \end{bmatrix}
+</math>
+Comparison shows that the left hand side equals the right hand side.
+|}
+
+This result can be generalized to higher dimensions using [[geometric algebra]]. In particular in any dimension [[bivector]]s can be identified with skew-symmetric matrices, so the product between a skew-symmetric matrix and vector is equivalent to the grade-1 part of the product of a bivector and vector.<ref name="lounesto2001">{{cite book
+  | author = Lounesto, Pertti
+  | title = Clifford algebras and spinors
+  | publisher = Cambridge: Cambridge University Press
+  | year = 2001
+  | isbn = 978-0-521-00551-7
+  | pages = 193
+}}</ref>  In three dimensions bivectors are [[Hodge dual|dual]] to vectors so the product is equivalent to the cross product, with the bivector instead of its vector dual. In higher dimensions the product can still be calculated but bivectors have more degrees of freedom and are not equivalent to vectors.<ref name="lounesto2001"/>
+
+This notation is also often much easier to work with, for example, in [[epipolar geometry]].
+
+From the general properties of the cross product follows immediately that
+
+:<math>[\mathbf{a}]_{\times} \, \mathbf{a} = \mathbf{0}</math> &nbsp; and &nbsp; <math>\mathbf{a}^\mathrm T \, [\mathbf{a}]_{\times} = \mathbf{0}</math>
+
+and from fact that ['''a''']<sub>×</sub> is skew-symmetric it follows that
+
+:<math>\mathbf{b}^\mathrm T \, [\mathbf{a}]_{\times} \, \mathbf{b} = 0. </math>
+
+The above-mentioned triple product expansion (bac–cab rule) can be easily proven using this notation.
+
+As mentioned above, the Lie algebra '''R'''<sup>3</sup> with cross product is isomorphic to the Lie algebra '''so(3)''', whose elements can be identified with the 3×3 [[skew-symmetric matrix|skew-symmetric matrices]]. The map '''a''' → ['''a''']<sub>×</sub> provides an isomorphism between '''R'''<sup>3</sup> and '''so(3)'''. Under this map, the cross product of 3-vectors corresponds to the [[commutator]] of 3x3 skew-symmetric matrices.
+
+:{| class="toccolours collapsible collapsed" width="70%" style="text-align:left"
+!Matrix conversion for cross product with canonical base vectors
+|-
+|Denoting with <math>\mathbf{e}_i \in \mathbf{R}^{3 \times 1}</math> the <math>i</math>-th canonical base vector, the cross product of a generic vector <math>\mathbf{v} \in \mathbf{R}^{3 \times 1}</math> with <math>\mathbf{e}_i</math> is given by: <math>\mathbf{v} \times \mathbf{e}_i = \mathbf{C}_i \mathbf{v}</math>, where
+
+<math> \mathbf{C}_1 = \begin{bmatrix} 0 & 0 & 0 \\ 0 & 0 & 1 \\ 0 & -1 & 0 \end{bmatrix}, \quad
+\mathbf{C}_2 = \begin{bmatrix} 0 & 0 & -1 \\ 0 & 0 & 0 \\ 1 & 0 & 0 \end{bmatrix}, \quad
+\mathbf{C}_3 = \begin{bmatrix} 0 & 1 & 0 \\ -1 & 0 & 0 \\ 0 & 0 & 0 \end{bmatrix}
+</math>
+
+These matrices share the following properties:
+* <math>\mathbf{C}^T_i = - \mathbf{C}_i</math> ([[skew-symmetric matrix|skew-symmetric]]);
+* Both trace and determinant are zero;
+* <math>\text{rank}(\mathbf{C}_i)=2</math>;
+* <math>\mathbf{C}_i \mathbf{C}^T_i = \mathbf{P}^{ ^\perp}_{\mathbf{e}_i}</math> (see below);
+
+The [[projection (linear algebra)#Orthogonal projection|orthogonal projection matrix]] of a vector <math>\mathbf{v} \neq \mathbf{0}</math> is given by <math>\mathbf{P}_{\mathbf{v}}=\mathbf{v}(\mathbf{v}^T \mathbf{v})^{-1} \mathbf{v}^T</math>. The projection matrix onto the [[orthogonal complement]] is given by <math>\mathbf{P}^{ ^\perp}_{\mathbf{v}} = \mathbf{I} - \mathbf{P}_{\mathbf{v}}</math>, where <math>\mathbf{I}</math> is the identity matrix. For the special case of <math>\mathbf{v} = \mathbf{e}_i</math>, it can be verified that
+
+<math> \mathbf{P}^{ ^\perp}_{\mathbf{e}_1} = \begin{bmatrix} 0 & 0 & 0 \\ 0 & 1 & 0 \\ 0 & 0 & 1 \end{bmatrix}, \quad
+\mathbf{P}^{ ^\perp}_{\mathbf{e}_2} = \begin{bmatrix} 1 & 0 & 0 \\ 0 & 0 & 0 \\ 0 & 0 & 1 \end{bmatrix}, \quad
+\mathbf{P}^{ ^\perp}_{\mathbf{e}_3} = \begin{bmatrix} 1 & 0 & 0 \\ 0 & 1 & 0 \\ 0 & 0 & 0 \end{bmatrix}
+</math>
+
+For other properties of orthogonal projection matrices, see [[projection (linear algebra)]].
+|}
+
+===Index notation for tensors===
+The cross product can alternatively be defined in terms of the [[Levi-Civita symbol]] ''ε<sub>ijk</sub>'' and a dot product ''η<sup>mi</sup>'' (= δ<sup>''mi''</sup> for an orthonormal basis), which are useful in converting vector notation for tensor applications:
+
+:<math>\mathbf{c} = \mathbf{a \times b} \Leftrightarrow\ c^m = \sum_{i=1}^3 \sum_{j=1}^3 \sum_{k=1}^3 \eta^{mi} \varepsilon_{ijk} a^j b^k</math>
+
+where the [[Indexed family|indices]] <math>i,j,k</math> correspond to vector components.  This characterization of the cross product is often expressed more compactly using the [[Einstein summation convention]] as
+:<math>\mathbf{c} = \mathbf{a \times b} \Leftrightarrow\ c^m = \eta^{mi} \varepsilon_{ijk} a^j b^k</math>
+
+in which repeated indices are summed over the values 1 to 3. Note that this representation is another form of the skew-symmetric representation of the cross product:
+
+:<math>\eta^{mi} \varepsilon_{ijk} a^j = [\mathbf{a}]_\times.</math>
+
+In [[classical mechanics]]: representing the cross product by using the Levi-Civita symbol can cause mechanical symmetries to be obvious when physical systems are [[isotropic]]. (An example: consider a particle in a Hooke's Law potential in three-space, free to oscillate in three dimensions; none of these dimensions are "special" in any sense, so symmetries lie in the cross-product-represented angular momentum, which are made clear by the abovementioned Levi-Civita representation).{{Citation needed|date=November 2009}}
+
+=== Mnemonic ===
+{{redirect|Xyzzy (mnemonic)||Xyzzy (disambiguation){{!}}Xyzzy}}
+
+The word "xyzzy" can be used to remember the definition of the cross product.
+
+If
+
+:<math>\mathbf{a} = \mathbf{b} \times \mathbf{c}</math>
+
+where:
+
+:<math>
+  \mathbf{a} = \begin{bmatrix}a_x\\a_y\\a_z\end{bmatrix},
+  \mathbf{b} = \begin{bmatrix}b_x\\b_y\\b_z\end{bmatrix},
+  \mathbf{c} = \begin{bmatrix}c_x\\c_y\\c_z\end{bmatrix}
+</math>
+
+then:
+
+:<math>a_x = b_y c_z - b_z c_y </math>
+:<math>a_y = b_z c_x - b_x c_z </math>
+:<math>a_z = b_x c_y - b_y c_x. </math>
+
+The second and third equations can be obtained from the first by simply vertically rotating the subscripts, {{nowrap|''x'' → ''y'' → ''z'' → ''x''}}. The problem, of course, is how to remember the first equation, and two options are available for this purpose: either to remember the relevant two diagonals of Sarrus's scheme (those containing '''''i'''''), or to remember the xyzzy sequence.
+
+Since the first diagonal in Sarrus's scheme is just the [[main diagonal]] of the [[cross product#Matrix notation|above]]-mentioned 3×3 matrix, the first three letters of the word xyzzy can be very easily remembered.
+
+=== Cross visualization ===
+Similarly to the mnemonic device above, a "cross" or X can be visualized between the two vectors in the equation. This may be helpful for remembering the correct cross product formula.
+
+If
+
+:<math>\mathbf{a} = \mathbf{b} \times \mathbf{c}</math>
+
+then:
+
+:<math>
+  \mathbf{a} =
+    \begin{bmatrix}b_x\\b_y\\b_z\end{bmatrix} \times
+    \begin{bmatrix}c_x\\c_y\\c_z\end{bmatrix}.
+</math>
+
+If we want to obtain the formula for <math>a_x</math> we simply drop the <math>b_x</math> and <math>c_x</math> from the formula, and take the next two components down:
+
+:<math>
+  a_x =
+    \begin{bmatrix}b_y\\b_z\end{bmatrix} \times
+    \begin{bmatrix}c_y\\c_z\end{bmatrix}.
+</math>
+
+When doing this for <math>a_y</math> the next two elements down should "wrap around" the matrix so that after the z component comes the x component. For clarity, when performing this operation for <math>a_y</math>, the next two components should be z and x (in that order). While for <math>a_z</math> the next two components should be taken as x and y.
+
+:<math>
+  a_y =
+    \begin{bmatrix}b_z\\b_x\end{bmatrix} \times
+    \begin{bmatrix}c_z\\c_x\end{bmatrix},
+  a_z =
+    \begin{bmatrix}b_x\\b_y\end{bmatrix} \times
+    \begin{bmatrix}c_x\\c_y\end{bmatrix}
+</math>
+
+For <math>a_x</math> then, if we visualize the cross operator as pointing from an element on the left to an element on the right, we can take the first element on the left and simply multiply by the element that the cross points to in the right hand matrix. We then subtract the next element down on the left, multiplied by the element that the cross points to here as well. This results in our <math>a_x</math> formula –
+
+:<math>a_x = b_y c_z - b_z c_y.</math>
+
+We can do this in the same way for <math>a_y</math> and <math>a_z</math> to construct their associated formulas.
+
+== Applications ==
+The cross product has applications in various contexts:  e.g. it is used in computational geometry, physics and engineering.
+A non-exhaustive list of examples follows.
+
+=== Computational geometry ===
+The cross product appears in the calculation of the distance of two [[Skew lines#Distance|skew lines]] (lines not in the same plane) from each other in three-dimensional space.
+
+The cross product can be used to calculate the normal for a triangle or polygon, an operation frequently performed in [[computer graphics]]. For example, the winding of a polygon (clockwise or anticlockwise) about a point within the polygon can be calculated by triangulating the polygon (like spoking a wheel) and summing the angles (between the spokes) using the cross product to keep track of the sign of each angle.
+
+In [[computational geometry]] of [[the plane]], the cross product is used to determine the sign of the [[acute angle]] defined by three points <math> p_1=(x_1,y_1), p_2=(x_2,y_2)</math> and <math> p_3=(x_3,y_3)</math>. It corresponds to the direction (upward or downward) of the cross product of the two coplanar [[vector (geometry)|vector]]s defined by the two pairs of points <math>(p_1, p_2)</math> and <math>(p_1, p_3)</math>. The sign of the acute angle is the sign of the expression
+:<math> P = (x_2-x_1)(y_3-y_1)-(y_2-y_1)(x_3-x_1),</math>
+which is the signed length of the cross product of the two vectors.
+
+In the "right-handed" coordinate system,  if the result is 0, the points are [[collinear]]; if it is positive, the three points constitute a positive angle of rotation around <math> p_1</math> from <math> p_2</math> to <math> p_3</math>, otherwise a negative angle. From another point of view, the sign of <math>P</math> tells whether <math> p_3</math> lies to the left or to the right of line <math> p_1, p_2.</math>
+
+The cross product is used in calculating the volume of a [[polyhedron]] such as a [[tetrahedron#Volume|tetrahedron]] or [[parallelepiped#Volume|parallelepiped]].
+
+===Angular momentum and torque===
+
+The [[angular momentum]] <math>\mathbf{L}</math> of a particle about a given origin is defined as:
+
+:  <math>\mathbf{L} = \mathbf{r} \times \mathbf{p},</math>
+
+where <math>\mathbf{r}</math> is the position vector of the particle relative to the origin, <math>\mathbf{p}</math> is the linear momentum of the particle.
+
+In the same way, the [[Moment (physics)|moment]] <math>\mathbf{M}</math> of a force <math>\mathbf{F}_\mathrm{B}</math> applied at point B around point A is given as:
+
+:  <math> \mathbf{M}_\mathrm{A} = \mathbf{r}_\mathrm{AB} \times \mathbf{F}_\mathrm{B}\,</math>
+
+In mechanics the ''moment of a force'' is also called ''[[torque]]'' and written as <math>\mathbf{\tau}</math>
+
+Since position <math>\mathbf{r}</math>, linear momentum <math>\mathbf{p}</math> and force <math>\mathbf{F}</math> are all ''true'' vectors, both the angular momentum <math>\mathbf{L}</math> and the moment of a force <math>\mathbf{M}</math> are [[pseudovector|''pseudovectors'']] or ''axial vectors''.
+
+===Rigid body===
+The cross product frequently appears in the description of rigid motions. Two points ''P''  and ''Q'' on a [[rigid body]] can be related by:
+
+: <math>\mathbf{v}_P - \mathbf{v}_Q = \mathbf{\omega} \times \left( \mathbf{r}_P - \mathbf{r}_Q \right)\,</math>
+
+where <math>\mathbf{r}</math> is the point's position, <math>\mathbf{v}</math> is its velocity and <math>\mathbf{\omega}</math> is the body's [[angular velocity]].
+
+Since position <math>\mathbf{r}</math> and velocity <math>\mathbf{v}</math> are ''true'' vectors, the angular velocity <math>\mathbf{\omega}</math> is a ''[[pseudovector]]'' or ''axial vector''.
+
+===Lorentz force===
+{{see also|Lorentz force}}
+The cross product is used to describe the [[Lorentz force]] experienced by a moving electric charge <math> q_e</math>:
+: <math>\mathbf{F} = q_e \left( \mathbf{E}+ \mathbf{v} \times \mathbf{B} \right)</math>
+
+Since velocity <math>\mathbf{v}</math>, force <math>\mathbf{F}</math> and electric field <math>\mathbf{E}</math> are all ''true'' vectors, the magnetic field <math>\mathbf{B}</math> is a ''[[pseudovector]]''.
+
+=== Other ===
+In [[vector calculus]], the cross product is used to define the formula for the [[vector operator]] [[Curl (mathematics)|curl]].
+
+The trick of rewriting a cross product in terms of a matrix multiplication appears frequently in [[epipolar geometry|epipolar]] and multi-view geometry, in particular when deriving matching constraints.
+
+== Cross product as an external product ==
+[[File:Exterior calc cross product.svg|right|thumb|The cross product in relation to the exterior product. In red are the orthogonal [[unit vector]], and the "parallel" unit bivector.]]
+The cross product can be defined in terms of the [[exterior product]]. In this context,{{which|date=June 2019}} it is an [[Cross product#External product|external product]].<ref>{{cite book|author=Greub, W|title=Multilinear Algebra|year=1978}}</ref> This view{{which|date=June 2019}} allows for a natural geometric interpretation of the cross product. In [[exterior algebra]] the exterior product of two vectors is a [[bivector]]. A bivector is an oriented plane element, in much the same way that a vector is an oriented line element. Given two vectors ''a'' and ''b'', one can view the bivector {{nowrap|1=''a'' ∧ ''b''}} as the oriented parallelogram spanned by ''a'' and ''b''. The cross product is then obtained by taking the [[Hodge star]] of the bivector {{nowrap|1=''a'' ∧ ''b''}}, mapping [[p-vector|2-vectors]] to vectors:
+
+:<math>a \times b = \star (a \wedge b) \,.</math>
+
+This can be thought of as the oriented multi-dimensional element "perpendicular" to the bivector. Only in three dimensions is the result an oriented line element – a vector – whereas, for example, in 4 dimensions the Hodge dual of a bivector is two-dimensional – another oriented plane element. So, only in three dimensions is the cross product of ''a'' and ''b'' the vector dual to the bivector {{nowrap|1=''a'' ∧ ''b''}}: it is perpendicular to the bivector, with orientation dependent on the coordinate system's handedness, and has the same magnitude relative to the unit normal vector as {{nowrap|1=''a'' ∧ ''b''}} has relative to the unit bivector; precisely the properties described above.
+
+== Cross product and handedness ==<!-- This section is linked from [[Vector calculus]] -->
+
+When measurable quantities involve cross products, the ''handedness'' of the coordinate systems used cannot be arbitrary. However, when physics laws are written as equations, it should be possible to make an arbitrary choice of the coordinate system (including handedness). To avoid problems, one should be careful to never write down an equation where the two sides do not behave equally under all transformations that need to be considered. For example, if one side of the equation is a cross product of two vectors, one must take into account that when the handedness of the coordinate system is ''not'' fixed a priori, the result is not a (true) vector but a [[pseudovector]]. Therefore, for consistency, the other side must also be a pseudovector.{{Citation needed|date=April 2008}}
+
+More generally, the result of a cross product may be either a vector or a pseudovector, depending on the type of its operands (vectors or pseudovectors). Namely, vectors and pseudovectors are interrelated in the following ways under application of the cross product:
+
+* vector &times; vector = pseudovector
+* pseudovector &times; pseudovector = pseudovector
+* vector &times; pseudovector = vector
+* pseudovector &times; vector = vector.
+
+So by the above relationships, the unit basis vectors '''i''', '''j''' and '''k''' of an orthonormal, right-handed (Cartesian) coordinate frame '''must''' all be pseudovectors (if a basis of mixed vector types is disallowed, as it normally is) since {{nowrap|1='''i''' × '''j''' = '''k'''}}, {{nowrap|1='''j''' × '''k''' = '''i'''}} and {{nowrap|1='''k''' × '''i''' = '''j'''}}.
+
+Because the cross product may also be a (true) vector, it may not change direction with a mirror image transformation. This happens, according to the above relationships, if one of the operands is a (true) vector and the other one is a pseudovector (e.g., the cross product of two vectors). For instance, a [[vector triple product]] involving three (true) vectors is a (true) vector.
+
+A handedness-free approach is possible using [[exterior algebra]].
+
+== Generalizations ==
+There are several ways to generalize the cross product to the higher dimensions.
+
+=== Lie algebra ===
+{{Main|Lie algebra}}
+The cross product can be seen as one of the simplest Lie products, and is thus generalized by [[Lie algebra]]s, which are axiomatized as binary products satisfying the axioms of multilinearity, skew-symmetry, and the Jacobi identity. Many Lie algebras exist, and their study is a major field of mathematics, called [[Lie theory]].
+
+For example, the [[Heisenberg algebra]] gives another Lie algebra structure on <math>\mathbf{R}^3.</math> In the basis <math>\{x,y,z\},</math> the product is <math>[x,y]=z, [x,z]=[y,z]=0.</math>
+
+=== Quaternions ===
+{{Further|quaternions and spatial rotation}}
+The cross product can also be described in terms of [[quaternion]]s, and this is why the letters '''i''', '''j''', '''k''' are a convention for the standard basis on '''R'''<sup>3</sup>. The unit vectors '''i''', '''j''', '''k''' correspond to "binary" (180 deg) rotations about their respective axes (Altmann, S. L., 1986, Ch. 12), said rotations being represented by "pure" quaternions (zero real part) with unit norms.
+
+For instance, the above given cross product relations among '''i''', '''j''', and '''k''' agree with the multiplicative relations among the quaternions ''i'', ''j'', and ''k''. In general, if a vector {{nowrap|[''a''<sub>1</sub>, ''a''<sub>2</sub>, ''a''<sub>3</sub>]}} is represented as the quaternion {{nowrap|''a''<sub>1</sub>''i'' + ''a''<sub>2</sub>''j'' + ''a''<sub>3</sub>''k''}}, the cross product of two vectors can be obtained by taking their product as quaternions and deleting the real part of the result. The real part will be the negative of the [[dot product]] of the two vectors.
+
+Alternatively, using the above identification of the 'purely imaginary' quaternions with '''R'''<sup>3</sup>, the cross product may be thought of as half of the [[commutator]] of two quaternions.
+
+=== Octonions ===
+{{See also|Seven-dimensional cross product|Octonion}}
+A cross product for 7-dimensional vectors can be obtained in the same way by using the [[octonions]] instead of the quaternions. The nonexistence of nontrivial vector-valued cross products of two vectors in other dimensions is related to the result from [[Hurwitz's theorem (normed division algebras)|Hurwitz's theorem]] that the only [[normed division algebra]]s are the ones with dimension 1, 2, 4, and 8.
+
+=== Exterior product ===
+{{Main|Exterior algebra|Comparison of vector algebra and geometric algebra#Cross and exterior products}}
+In general dimension, there is no direct analogue of the binary cross product that yields specifically a vector. There is however the [[exterior product]], which has similar properties, except that the exterior product of two vectors is now a [[p-vector|2-vector]] instead of an ordinary vector. As mentioned above, the cross product can be interpreted as the exterior product in three dimensions by using the Hodge star operator to map 2-vectors to vectors.  The Hodge dual of the exterior product yields an {{nowrap|(''n'' − 2)}}-vector, which is a natural generalization of the cross product in any number of dimensions.
+
+The exterior product and dot product can be combined (through summation) to form the [[Geometric algebra|geometric product]] in [[geometric algebra]].
+
+=== External product ===
+As mentioned above, the cross product can be interpreted in three dimensions as the Hodge dual of the exterior product. In any finite ''n'' dimensions, the Hodge dual of the exterior product of {{nowrap|''n'' − 1}} vectors is a vector. So, instead of a binary operation, in arbitrary finite dimensions, the cross product is generalized as the Hodge dual of the exterior product of some given {{nowrap|''n'' − 1}} vectors. This generalization is called '''external product'''.<ref>{{cite book|editor=Hogben, L|editor-link= Leslie Hogben |title=Handbook of Linear Algebra|year=2007}}{{page needed|date=September 2019}}</ref>
+
+=== Commutator product ===
+{{Main|Geometric algebra#Extensions of the inner and exterior products|Cross product#Cross product and handedness|Cross product#Lie algebra}}
+
+Interpreting the three-dimensional [[vector space]] of the algebra as the [[bivector|2-vector]] (not the 1-vector) [[Graded vector space|subalgebra]] of the three-dimensional [[geometric algebra]], where <math>\mathbf{i} = \mathbf{e_2} \mathbf{e_3}</math>, <math>\mathbf{j} = \mathbf{e_1} \mathbf{e_3}</math>, and <math>\mathbf{k} = \mathbf{e_1} \mathbf{e_2}</math>, the cross product corresponds exactly to the [[geometric algebra#Extensions of the inner and exterior products|commutator product]] in geometric algebra and both use the same symbol <math>\times</math>. The commutator product is defined for 2-vectors <math>A</math> and <math>B</math> in geometric algebra as:
+
+: <math>A \times B = \tfrac{1}{2}(AB - BA) </math>
+
+where <math>AB</math> is the [[geometric algebra#The geometric product|geometric product]].<ref>{{cite book|title=Understanding Geometric Algebra for Electromagnetic Theory|year=2011|last1=Arthur|first1=John W.|page=49|isbn=978-0470941638|publisher=[[IEEE Press]]|url=https://books.google.com/books/about/Understanding_Geometric_Algebra_for_Elec.html?id=rxGCaDvBCoAC}}</ref>
+
+The commutator product could be generalised to arbitrary [[multivector#Geometric algebra|multivectors]] in three dimensions, which results in a multivector consisting of only elements of [[Graded vector space|grades]] 1 (1-vectors/[[Cross product#Cross product and handedness|true vectors]]) and 2 (2-vectors/[[pseudovector]]s). While the commutator product of two 1-vectors is indeed the same as the [[exterior product]] and yields a 2-vector, the commutator of a 1-vector and a 2-vector yields a true vector, corresponding instead to the [[Geometric algebra#Extensions of the inner and exterior products|left and right contractions]] in geometric algebra. The commutator product of two 2-vectors has no corresponding equivalent product, which is why the commutator product is defined in the first place for 2-vectors. Furthermore, the commutator triple product of three 2-vectors is the same as the [[vector triple product]] of the same three pseudovectors in vector algebra. However, the commutator triple product of three 1-vectors in geometric algebra is instead the [[Sign (mathematics)#Sign of a direction|negative]] of the [[vector triple product]] of the same three true vectors in vector algebra.
+
+Generalizations to higher dimensions is provided by the same commutator product of 2-vectors in higher-dimensional geometric algebras, but the 2-vectors are no longer pseudovectors. Just as the commutator product/cross product of 2-vectors in three dimensions [[Cross product#Lie algebra|correspond to the simplest Lie algebra]], the 2-vector subalgebras of higher dimensional geometric algebra equipped with the commutator product also correspond to the Lie algebras.<ref>{{cite book|title=Geometric Algebra for Physicists|year=2003|last1=Doran|first1=Chris|last2=Lasenby|first2=Anthony|pages=401–408|isbn=978-0521715959|publisher=[[Cambridge University Press]]|url=https://books.google.com/books/about/Geometric_Algebra_for_Physicists.html?id=VW4yt0WHdjoC}}</ref> Also as in three dimensions, the commutator product could be further generalised to arbitrary multivectors.
+
+=== Multilinear algebra ===
+In the context of [[multilinear algebra]], the cross product can be seen as the (1,2)-tensor (a [[mixed tensor]], specifically a [[bilinear map]]) obtained from the 3-dimensional [[volume form]],<ref group="note">By a volume form one means a function that takes in ''n'' vectors and gives out a scalar, the volume of the [[Parallelepiped#Parallelotope|parallelotope]] defined by the vectors: <math> V\times \cdots \times V \to \mathbf{R}.</math> This is an ''n''-ary multilinear skew-symmetric form. In the presence of a basis, such as on <math>\mathbf{R}^n,</math> this is given by the [[determinant]], but in an abstract vector space, this is added structure. In terms of [[G-structure|''G''-structures]], a volume form is an [[Special linear group|<math> SL</math>]]-structure.</ref> a (0,3)-tensor, by [[Raising and lowering indices|raising an index]].
+
+In detail, the 3-dimensional volume form defines a product <math> V \times V \times V \to \mathbf{R},</math> by taking the determinant of the matrix given by these 3 vectors.
+By [[Dual space|duality]], this is equivalent to a function <math> V \times V \to V^*,</math> (fixing any two inputs gives a function <math> V \to \mathbf{R}</math> by evaluating on the third input) and in the presence of an [[inner product]] (such as the [[dot product]]; more generally, a non-degenerate bilinear form), we have an isomorphism <math> V \to V^*,</math> and thus this yields a map <math> V \times V \to V,</math> which is the cross product: a (0,3)-tensor (3 vector inputs, scalar output) has been transformed into a (1,2)-tensor (2 vector inputs, 1 vector output) by "raising an index".
+
+Translating the above algebra into geometry, the function "volume of the parallelepiped defined by <math> (a,b,-)</math>" (where the first two vectors are fixed and the last is an input), which defines a function <math> V \to \mathbf{R}</math>, can be ''represented'' uniquely as the dot product with a vector: this vector is the cross product <math> a \times b.</math> From this perspective, the cross product is ''defined'' by the [[scalar triple product]], <math>\mathrm{Vol}(a,b,c) = (a\times b)\cdot c.</math>
+
+In the same way, in higher dimensions one may define generalized cross products by raising indices of the ''n''-dimensional volume form, which is a <math> (0,n)</math>-tensor.
+The most direct generalizations of the cross product are to define either:
+* a <math> (1,n-1)</math>-tensor, which takes as input <math> n-1</math> vectors, and gives as output 1 vector – an <math> (n-1)</math>-ary vector-valued product, or
+* a <math> (n-2,2)</math>-tensor, which takes as input 2 vectors and gives as output [[skew-symmetric tensor]] of rank {{nowrap|''n'' − 2}} – a binary product with rank {{nowrap|''n'' − 2}} tensor values.  One can also define <math>(k,n-k)</math>-tensors for other ''k''.
+
+These products are all multilinear and skew-symmetric, and can be defined in terms of the determinant and [[parity (physics)|parity]].
+
+The <math> (n-1)</math>-ary product can be described as follows: given <math> n-1</math> vectors <math> v_1,\dots,v_{n-1}</math> in <math>\mathbf{R}^n,</math> define their generalized cross product <math> v_n = v_1 \times \cdots \times v_{n-1}</math> as:
+* perpendicular to the hyperplane defined by the <math> v_i,</math>
+* magnitude is the volume of the parallelotope defined by the <math> v_i,</math> which can be computed as the [[Gram determinant]] of the <math> v_i,</math>
+* oriented so that <math> v_1,\dots,v_n</math> is positively oriented.
+This is the unique multilinear, alternating product which evaluates to <math> e_1 \times \cdots \times e_{n-1} = e_n</math>, <math> e_2 \times \cdots \times e_n = e_1,</math> and so forth for cyclic permutations of indices.
+
+In coordinates, one can give a formula for this <math> (n-1)</math>-ary analogue of the cross product in '''R'''<sup>''n''</sup> by:
+
+:<math>\bigwedge(\mathbf{v}_1,\dots,\mathbf{v}_{n-1}) =
+  \begin{vmatrix}
+    v_1{}^1 &\cdots &v_1{}^{n}\\
+    \vdots  &\ddots &\vdots\\
+    v_{n-1}{}^1 & \cdots &v_{n-1}{}^{n}\\
+    \mathbf{e}_1 &\cdots &\mathbf{e}_{n}
+  \end{vmatrix}.
+</math>
+
+This formula is identical in structure to the determinant formula for the normal cross product in '''R'''<sup>3</sup> except that the row of basis vectors is the last row in the determinant rather than the first. The reason for this is to ensure that the ordered vectors ('''v'''<sub>1</sub>, ...,'''v'''<sub>''n''−1</sub>, Λ('''v'''<sub>1</sub>, ...,'''v'''<sub>''n''−1</sub>)) have a positive [[orientation (mathematics)|orientation]] with respect to ('''e'''<sub>1</sub>, ..., '''e'''<sub>''n''</sub>). If ''n'' is odd, this modification leaves the value unchanged, so this convention agrees with the normal definition of the binary product. In the case that ''n'' is even, however, the distinction must be kept. This <math> (n-1)</math>-ary form enjoys many of the same properties as the vector cross product: it is [[alternating form|alternating]] and linear in its arguments, it is perpendicular to each argument, and its magnitude gives the hypervolume of the region bounded by the arguments. And just like the vector cross product, it can be defined in a coordinate independent way as the Hodge dual of the wedge product of the arguments.
+
+=== Skew-symmetric matrix ===
+
+If the cross product is defined as a binary operation, it takes as ''input'' exactly two vectors. If its ''output'' is not required to be a vector or a pseudovector but instead a ''[[Matrix (mathematics)|matrix]]'', then it can be generalized in an arbitrary number of dimensions.<ref name=cross_prod_Maxwell_ND>{{Cite journal |author = A. W. McDavid |author2 = C. D. McMullen |title = Generalizing Cross Products and Maxwell's Equations to Universal Extra Dimensions |year = 2006 |url = https://arxiv.org/ftp/hep-ph/papers/0609/0609260.pdf}}</ref><ref name=prod_vett_ND>{{cite book |author =C. A. Gonano |title = Estensione in N-D di prodotto vettore e rotore e loro applicazioni |publisher = Politecnico di Milano, Italy. |year = 2011 |url= https://www.politesi.polimi.it/bitstream/10589/34061/1/2011_12_Gonano.pdf |isbn=<!--none--> }}</ref><ref name=cross_prod_ND>{{Cite journal |author = C. A. Gonano |author2 = R. E. Zich |title = Cross product in N Dimensions – the doublewedge product |year = 2014 |url = http://arxiv-web3.library.cornell.edu/pdf/1408.5799v1.pdf }}</ref>
+
+In mechanics, for example, the [[angular velocity]] can be interpreted either as a pseudovector <math>\omega</math> or as a [[anti-symmetric matrix]] or [[skew-symmetric tensor]] <math>\Omega</math>. In the latter case, the velocity law for a [[rigid body]] looks:
+: <math>\mathbf{v}_P - \mathbf{v}_Q = {\Omega} \cdot\left( \mathbf{r}_P - \mathbf{r}_Q \right)</math>
+
+where Ω is formally defined from the rotation matrix <math>R^{N\times N}</math> associated to body's frame: <math>\Omega \triangleq \frac{d R}{dt}R^\mathrm{T}.</math> In three-dimensions holds:
+: <math>\Omega =  [\omega]_{\times} =
+\begin{bmatrix}
+\,\,0&\!-\omega_3&\,\,\,\omega_2\\
+\,\,\,\omega_3&0&\!-\omega_1\\
+\!-\omega_2&\,\,\omega_1&\,\,0
+\end{bmatrix}
+</math>
+
+In [[quantum mechanics]] the [[angular momentum]] <math>L</math> is often represented as an anti-symmetric matrix or tensor operator. More precisely, it is the result of cross product involving position <math>\mathbf{x}</math> and linear momentum <math>\mathbf{p}</math>:
+
+:<math>L_{ij} = x_i p_j -  x_j p_i </math>
+
+Since both <math>\mathbf{x}</math> and <math>\mathbf{p}</math> can have an arbitrary number <math>N</math> of components, that kind of cross product can be extended to any dimension, holding the "physical" interpretation of the operation.
+
+See {{section link||Alternative ways to compute the cross product}} for numerical details.
+
+== History ==
+
+In 1773, [[Joseph-Louis Lagrange]] introduced the component form of both the dot and cross products in order to study the [[tetrahedron]] in three dimensions.<ref>{{cite book|author=Lagrange, JL|title=Oeuvres|volume=vol 3|chapter=Solutions analytiques de quelques problèmes sur les pyramides triangulaires|year=1773}}</ref>  In 1843, [[William Rowan Hamilton]] introduced the [[quaternion]] product, and with it the terms "vector" and "scalar". Given two quaternions {{nowrap|[0, '''u''']}} and {{nowrap|[0, '''v''']}}, where '''u''' and '''v''' are vectors in '''R'''<sup>3</sup>, their quaternion product can be summarized as {{nowrap|[−'''u''' ⋅ '''v''', '''u''' × '''v''']}}. [[James Clerk Maxwell]] used Hamilton's quaternion tools to develop his famous [[Maxwell's equations|electromagnetism equations]], and for this and other reasons quaternions for a time were an essential part of physics education.
+
+In 1878 [[William Kingdon Clifford]] published his [[Elements of Dynamic]] which was an advanced text for its time. He defined the product of two vectors<ref>[[William Kingdon Clifford]] (1878) [http://dlxs2.library.cornell.edu/cgi/t/text/text-idx?c=math;cc=math;view=toc;subview=short;idno=04370002 Elements of Dynamic]{{dead link|date=July 2016 |bot=InternetArchiveBot |fix-attempted=yes }}, Part I, page 95, London: MacMillan & Co; online presentation by [[Cornell University]] ''Historical Mathematical Monographs''</ref> to have magnitude equal to the [[area]] of the [[parallelogram]] of which they are two sides, and direction perpendicular to their plane.
+
+[[Oliver Heaviside]] and [[Josiah Willard Gibbs]] also felt that quaternion methods were too cumbersome, often requiring the scalar or vector part of a result to be extracted. Thus, about forty years after the quaternion product, the [[dot product]] and cross product were introduced &mdash; to heated opposition. Pivotal to (eventual) acceptance was the efficiency of the new approach, allowing Heaviside to reduce the equations of electromagnetism from Maxwell's original 20 to the four commonly seen today.<ref>{{Cite book |first = Paul J.|last = Nahin |title = Oliver Heaviside: the life, work, and times of an electrical genius of the Victorian age|publisher = JHU Press |isbn = 0-8018-6909-9 |year = 2000 |pages = 108–109}}</ref>
+
+Largely independent of this development, and largely unappreciated at the time, [[Hermann Grassmann]] created a geometric algebra not tied to dimension two or three, with the [[exterior product]] playing a central role. In 1853 [[Augustin-Louis Cauchy]], a contemporary of Grassmann, published a paper on algebraic keys which were used to solve equations and had the same multiplication properties as the cross product.<ref>{{cite book|last=Crowe|first=Michael J.|title=A History of Vector Analysis|year=1994|publisher=Dover|isbn=0-486-67910-1|page=83}}</ref><ref>{{cite book|last=Cauchy|first=Augustin-Louis|title=Ouvres |volume=12 |page=[https://books.google.com/books?id=0k9eAAAAcAAJ&pg=PA16#v=onepage&q&f=false 16]|year=1900}}</ref> Clifford combined the algebras of Hamilton and Grassmann to produce [[Clifford algebra]], where in the case of three-dimensional vectors the bivector produced from two vectors dualizes to a vector, thus reproducing the cross product.
+
+The cross notation and the name "cross product" began with Gibbs. Originally they appeared in privately published notes for his students in 1881 as ''Elements of Vector Analysis''. The utility for mechanics was noted by [[Aleksandr Kotelnikov]]. Gibbs's notation and the name "cross product" later reached a wide audience through [[Vector Analysis]], a textbook by [[Edwin Bidwell Wilson]], a former student. Wilson rearranged material from Gibbs's lectures, together with material from publications by Heaviside, Föpps, and Hamilton. He divided [[vector analysis]] into three parts:
+{{quote|First, that which concerns addition and the scalar and vector products of vectors. Second, that which concerns the differential and integral calculus in its relations to scalar and vector functions. Third, that which contains the theory of the linear vector function.}}
+
+Two main kinds of vector multiplications were defined, and they were called as follows:
+*The '''direct''', '''scalar''', or '''dot''' product of two vectors
+*The '''skew''', '''vector''', or '''cross''' product of two vectors
+Several kinds of [[triple product]]s and products of more than three vectors were also examined. The above-mentioned triple product expansion was also included.
+
+== See also ==
+
+* [[Bivector]]
+* [[Cartesian product]] – A product of two sets
+* [[Dot product]]
+* [[Exterior algebra]]
+* [[Geometric algebra#Rotating systems|Geometric algebra: Rotating systems]]
+* [[Multiple cross products]] – Products involving more than three vectors
+* [[Pseudovector]]
+* [[×]] (the symbol)
+
+== Notes ==
+{{Reflist|group=note}}
+
+== References ==
+{{reflist|30em}}
+* {{Cite book | last=Cajori | first=Florian | author-link=Florian Cajori | title=A History Of Mathematical Notations Volume II | year=1929 | publisher=[[Open Court Publishing Company|Open Court Publishing]] | url=https://archive.org/details/historyofmathema027671mbp |  isbn=978-0-486-67766-8 | page=&nbsp;134 | ref=harv | postscript=<!--None-->}}
+* [[E. A. Milne]] (1948) [[Vectorial Mechanics]], Chapter 2: Vector Product, pp 11 –31, London: [[Methuen Publishing]].
+* {{Cite book | last=Wilson | first=Edwin Bidwell | title=Vector Analysis: A text-book for the use of students of mathematics and physics, founded upon the lectures of J. Willard Gibbs | year=1901 | publisher=[[Yale University Press]] | isbn=<!--none--> | url=https://archive.org/details/117714283 | ref=harv | postscript=<!--None-->}}
+* {{Cite book |author = T. Levi-Civita |author2 = U. Amaldi |title = Lezioni di meccanica razionale |publisher = Zanichelli editore |location = Bologna |year = 1949 |language = Italian}}
+
+== External links ==
+* {{Springer |title = Cross product |id = p/c027120}}
+* {{Mathworld |title = Cross Product |urlname = CrossProduct}}
+* [http://behindtheguesses.blogspot.com/2009/04/dot-and-cross-products.html A quick geometrical derivation and interpretation of cross products]
+* {{cite arXiv |title = Cross product in N Dimensions – the doublewedge product |eprint = 1408.5799 |first1 = Carlo Andrea |last1 = Gonano |first2 = Riccardo Enrico |last2 = Zich |class = math.GM |date = 21 July 2014 }} Polytechnic University of Milan, Italy.
+* {{cite journal |title = Multi-dimensional vector product |arxiv = math/0204357 |first = Zurab K. |last = Silagadze |date = 30 April 2002 |doi=10.1088/0305-4470/35/23/310 |volume=35 |journal=Journal of Physics A: Mathematical and General |pages=4949–4953|bibcode=2002JPhA...35.4949S }} (it is only possible in 7-D space)
+* [https://web.archive.org/web/20060424151900/http://physics.syr.edu/courses/java-suite/crosspro.html An interactive tutorial] created at [[Syracuse University]] – (requires [[Java (programming language)|java]])
+* [http://www.cs.berkeley.edu/~wkahan/MathH110/Cross.pdf W. Kahan (2007). Cross-Products and Rotations in Euclidean 2- and 3-Space. University of California, Berkeley (PDF).]
+
+{{linear algebra}}
+
+{{DEFAULTSORT:Cross Product}}
+[[Category:Bilinear operators]]
+[[Category:Binary operations]]
+[[Category:Linear algebra]]
+[[Category:Analytic geometry]]
+[[Category:Vectors (mathematics and physics)]]
