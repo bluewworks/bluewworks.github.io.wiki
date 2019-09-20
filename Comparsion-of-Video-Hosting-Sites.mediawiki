@@ -1,0 +1,326 @@
+'''[[Video hosting service]]s''' are platforms which allow users to upload, [[video sharing|share videos]] or [[Live streaming|live stream]] their own videos to the Internet. These can either be for the general public to watch, or particular users on a shared network. The most popular video hosting website is [[YouTube]], with 1.8 billion logged-in users per month and the most extensive catalog of online videos.<ref>{{Cite web|url=https://www.businessinsider.com/youtube-user-statistics-2018-5|title=YouTube now has over 1.8 billion users every month, within spitting distance of Facebook's 2 billion|last=Gilbert|first=Ben|website=Business Insider|access-date=2019-02-11}}</ref> There are some countries in the world which place [[Censorship of YouTube|restrictions on YouTube]], so some of these respective countries have their own regional video sharing websites.
+
+== Notable examples ==
+=== Specifically dedicated video hosting websites ===
+{| class="wikitable sortable mw-collapsible"
+|+Alexa global rankings as of 29th of June 2019:
+|-
+!Name
+!Language
+!data-sort-type=number|Alexa global ranking
+|-
+|[[AcFun]]
+|Mandarin
+|1,329<ref>{{Cite web|url=https://www.alexa.com/siteinfo/acfun.cn|title=Acfun.cn Traffic, Demographics and Competitors - Alexa|website=www.alexa.com|access-date=2019-06-29}}</ref>
+|-
+|[[AfreecaTV|Afreeca TV]]*
+|Korean
+|855<ref>{{Cite web|url=https://www.alexa.com/siteinfo/afreecatv.com|title=Afreecatv.com Traffic, Demographics and Competitors - Alexa|website=www.alexa.com|access-date=2019-06-29}}</ref>
+|-
+|[[Aparat]]
+|Iranian
+|107<ref>{{Cite web|url=https://www.alexa.com/siteinfo/aparat.com|title=Aparat.com Traffic, Demographics and Competitors - Alexa|website=www.alexa.com|access-date=2019-06-29}}</ref>
+|-
+|[[Bilibili]]
+|Mandarin
+|39<ref>{{Cite web|url=https://www.alexa.com/siteinfo/bilibili.com|title=Bilibili.com Traffic, Demographics and Competitors - Alexa|website=www.alexa.com|access-date=2019-06-29}}</ref>
+|-
+|[[BitChute]]
+|Multilingual
+|4,070<ref>{{Cite web|url=https://www.alexa.com/siteinfo/bitchute.com|title=Bitchute.com Traffic, Demographics and Competitors - Alexa|website=www.alexa.com|access-date=2019-06-29}}</ref>
+|-
+|[[Dailymotion]]
+|Multilingual
+|134<ref>{{Cite web|url=https://www.alexa.com/siteinfo/dailymotion.com|title=Dailymotion.com Traffic, Demographics and Competitors - Alexa|website=www.alexa.com|access-date=2019-06-29}}</ref>
+|-
+|[[Godtube]]
+|English
+|37,092<ref>{{Cite web|url=https://www.alexa.com/siteinfo/godtube.com|title=Godtube.com Traffic, Demographics and Competitors - Alexa|website=www.alexa.com|access-date=2019-06-29}}</ref>
+|-
+|[[IQiyi]]
+|Mandarin
+|96<ref>{{Cite web|url=https://www.alexa.com/siteinfo/iqiyi.com|title=Iqiyi.com Traffic, Demographics and Competitors - Alexa|website=www.alexa.com|access-date=2019-06-29}}</ref>
+|-
+|[[LiveLeak]]
+|Multilingual
+|2,134<ref>{{Cite web|url=https://www.alexa.com/siteinfo/liveleak.com|title=Liveleak.com Traffic, Demographics and Competitors - Alexa|website=www.alexa.com|access-date=2019-06-29}}</ref>
+|-
+|[[Metacafe]]
+|Multilingual
+|19,552<ref>{{Cite web|url=https://www.alexa.com/siteinfo/metacafe.com|title=Metacafe.com Traffic, Demographics and Competitors - Alexa|website=www.alexa.com|access-date=2019-06-29}}</ref>
+|-
+|[[Mixer (website)|Mixer]]*
+|English
+|2,409<ref>{{Cite web|url=https://www.alexa.com/siteinfo/mixer.com|title=Mixer.com Traffic, Demographics and Competitors - Alexa|website=www.alexa.com|access-date=2019-06-29}}</ref>
+|-
+|[[Niconico]]
+|Japanese
+|101<ref>{{Cite web|url=https://www.alexa.com/siteinfo/nicovideo.jp|title=Nicovideo.jp Traffic, Demographics and Competitors - Alexa|website=www.alexa.com|access-date=2019-06-29}}</ref>
+|-
+|[[Periscope (app)|Periscope]]*
+|Multilingual
+|3,291<ref>{{Cite web|url=https://www.alexa.com/siteinfo/pscp.tv|title=Pscp.tv Traffic, Demographics and Competitors - Alexa|website=www.alexa.com|access-date=2019-06-29}}</ref>
+|-
+|[[Rutube]]
+|Russian
+|1,150<ref>{{Cite web|url=https://www.alexa.com/siteinfo/rutube.ru|title=Rutube.ru Traffic, Demographics and Competitors - Alexa|website=www.alexa.com|access-date=2019-06-29}}</ref>
+|-
+|[[SchoolTube]]
+|English
+|109,945<ref>{{Cite web|url=https://www.alexa.com/siteinfo/schooltube.com|title=Schooltube.com Traffic, Demographics and Competitors - Alexa|website=www.alexa.com|access-date=2019-06-29}}</ref>
+|-
+|[[Smashcast.tv]]*
+|Multilingual
+|132,286<ref>{{Cite web|url=https://www.alexa.com/siteinfo/smashcast.tv|title=Smashcast.tv Traffic, Demographics and Competitors - Alexa|website=www.alexa.com|access-date=2019-06-29}}</ref>
+|-
+|[[Trilulilu.ro|Trilulilu]]
+|Romanian 
+|114,866<ref>{{Cite web|url=https://www.alexa.com/siteinfo/trilulilu.ro|title=Trilulilu.ro Traffic, Demographics and Competitors - Alexa|website=www.alexa.com|access-date=2019-06-29}}</ref>
+|-
+|[[Tudou]]
+|Mandarin
+|1,663<ref>{{Cite web|url=https://www.alexa.com/siteinfo/tudou.com|title=Tudou.com Traffic, Demographics and Competitors - Alexa|website=www.alexa.com|access-date=2019-06-29}}</ref>
+|-
+|[[Tune.pk|Tune]]
+|English
+|8,587<ref>{{Cite web|url=https://www.alexa.com/siteinfo/tune.pk|title=Tune.pk Traffic, Demographics and Competitors - Alexa|website=www.alexa.com|access-date=2019-06-29}}</ref>
+|-
+|[[TV UOL]]
+|Portuguese
+|101,382<ref>{{Cite web|url=https://www.alexa.com/siteinfo/tvuol.uol.com.br|title=Tvuol.uol.com.br Traffic, Demographics and Competitors - Alexa|website=www.alexa.com|access-date=2019-06-29}}</ref>
+|-
+|[[Twitch.tv|Twitch]]*
+|Multilingual
+|26<ref>{{Cite web|url=https://www.alexa.com/siteinfo/twitch.tv|title=Twitch.tv Traffic, Demographics and Competitors - Alexa|website=www.alexa.com|access-date=2019-06-29}}</ref>
+|-
+|[[VBOX7]]
+|Bulgarian
+|16,437<ref>{{Cite web|url=https://www.alexa.com/siteinfo/vbox7.com|title=Vbox7.com Traffic, Demographics and Competitors - Alexa|website=www.alexa.com|access-date=2019-06-29}}</ref>
+|-
+|[[Veoh]]
+|Multilingual
+|32,967<ref>{{Cite web|url=https://www.alexa.com/siteinfo/veoh.com|title=Veoh.com Traffic, Demographics and Competitors - Alexa|website=www.alexa.com|access-date=2019-06-29}}</ref>
+|-
+|[[Vimeo]]
+|Multilingual
+|129<ref>{{Cite web|url=https://www.alexa.com/siteinfo/vimeo.com|title=Vimeo.com Traffic, Demographics and Competitors - Alexa|website=www.alexa.com|access-date=2019-06-29}}</ref>
+|-
+|[[Youku]]
+|Mandarin
+|187<ref>{{Cite web|url=https://www.alexa.com/siteinfo/youku.com|title=Youku.com Traffic, Demographics and Competitors - Alexa|website=www.alexa.com|access-date=2019-06-29}}</ref>
+|-
+|[[YouTube]]
+|Multilingual
+|2<ref>{{Cite web|url=https://www.alexa.com/siteinfo/youtube.com|title=Youtube.com Traffic, Demographics and Competitors - Alexa|website=www.alexa.com|access-date=2019-06-29}}</ref>
+|}
+: <nowiki>*</nowiki> ''Website predominately hosts live streaming video.''
+
+=== Websites dedicated to adult and pornographic video sharing ===
+{| class="wikitable sortable mw-collapsible"
+|+Alexa global rankings as of 11th of February 2019:
+|-
+!Name
+!Language
+!data-sort-type=number|Alexa global ranking
+|-
+|[[Chaturbate]]
+|Multilingual
+|144<ref>{{Cite web|url=https://www.alexa.com/siteinfo/chaturbate.com|title=Chaturbate.com Traffic, Demographics and Competitors - Alexa|website=www.alexa.com|access-date=2019-02-13}}</ref>
+|-
+|[[LiveJasmin]]
+|Multilingual
+|44<ref>{{Cite web|url=https://www.alexa.com/siteinfo/livejasmin.com|title=Livejasmin.com Traffic, Demographics and Competitors - Alexa|website=www.alexa.com|access-date=2019-02-13}}</ref>
+|-
+|[[Pornhub]]
+|Multilingual
+|27<ref>{{Cite web|url=https://www.alexa.com/siteinfo/pornhub.com|title=Pornhub.com Traffic, Demographics and Competitors - Alexa|website=www.alexa.com|access-date=2019-02-11}}</ref>
+|-
+|[[PornMD]]
+|Multilingual
+|1,699<ref>{{Cite web|url=https://www.alexa.com/siteinfo/pornmd.com|title=Pornmd.com Traffic, Demographics and Competitors - Alexa|website=www.alexa.com|access-date=2019-02-11}}</ref>
+|-
+|[[RedTube]]
+|Multilingual
+|266<ref>{{Cite web|url=https://www.alexa.com/siteinfo/redtube.com|title=Redtube.com Traffic, Demographics and Competitors - Alexa|website=www.alexa.com|access-date=2019-02-11}}</ref>
+|-
+|[[XHamster]]
+|Multilingual
+|60<ref>{{Cite web|url=https://www.alexa.com/siteinfo/xhamster.com|title=Xhamster.com Traffic, Demographics and Competitors - Alexa|website=www.alexa.com|access-date=2019-02-11}}</ref>
+|-
+|[[XNXX]]
+|Multilingual
+|93<ref>{{Cite web|url=https://www.alexa.com/siteinfo/xnxx.com|title=Xnxx.com Traffic, Demographics and Competitors - Alexa|website=www.alexa.com|access-date=2019-02-11}}</ref>
+|-
+|[[xtube]]
+|Multilingual
+|951<ref>{{Cite web|url=https://www.alexa.com/siteinfo/xtube.com|title=Xtube.com Traffic, Demographics and Competitors - Alexa|website=www.alexa.com|access-date=2019-02-11}}</ref>
+|-
+|[[XVideos]]
+|Multilingual
+|45<ref>{{Cite web|url=https://www.alexa.com/siteinfo/xvideos.com|title=Xvideos.com Traffic, Demographics and Competitors - Alexa|website=www.alexa.com|access-date=2019-02-11}}</ref>
+|-
+|[[YouPorn]]
+|Multilingual
+|211<ref>{{Cite web|url=https://www.alexa.com/siteinfo/youporn.com|title=Youporn.com Traffic, Demographics and Competitors - Alexa|website=www.alexa.com|access-date=2019-02-11}}</ref>
+|}
+
+=== Larger websites which allow the hosting of videos ===
+{| class="wikitable sortable mw-collapsible"
+|+Alexa global rankings as of 11th of February 2019:
+|-
+! Name
+! Language
+! data-sort-type=number|Alexa global ranking
+|-
+|[[Archive.org]]
+|Multilingual
+|247<ref>{{Cite web|url=https://www.alexa.com/siteinfo/archive.org|title=Archive.org Traffic, Demographics and Competitors - Alexa|website=www.alexa.com|access-date=2019-02-11}}</ref>
+|-
+|[[Facebook]]
+|Multilingual
+|3<ref>{{Cite web|url=https://www.alexa.com/siteinfo/facebook.com|title=Facebook.com Traffic, Demographics and Competitors - Alexa|website=www.alexa.com|access-date=2019-02-11}}</ref>
+|-
+|[[Flickr]]
+|Multilingual
+|350<ref>{{Cite web|url=https://www.alexa.com/siteinfo/flickr.com|title=Flickr.com Traffic, Demographics and Competitors - Alexa|website=www.alexa.com|access-date=2019-02-11}}</ref>
+|-
+|[[Instagram]]
+|Multilingual
+|16<ref>{{Cite web|url=https://www.alexa.com/siteinfo/instagram.com|title=Instagram.com Traffic, Demographics and Competitors - Alexa|website=www.alexa.com|access-date=2019-02-11}}</ref>
+|-
+|[[Myspace|MySpace]]
+|Multilingual
+|4,244<ref>{{Cite web|url=https://www.alexa.com/siteinfo/myspace.com|title=Myspace.com Traffic, Demographics and Competitors - Alexa|website=www.alexa.com|access-date=2019-02-11}}</ref>
+|-
+|[[Newgrounds]]
+|English
+|2,349<ref>{{Cite web|url=https://www.alexa.com/siteinfo/newgrounds.com|title=Newgrounds.com Traffic, Demographics and Competitors - Alexa|website=www.alexa.com|access-date=2019-02-11}}</ref>
+|-
+|[[Photobucket]]
+|Multilingual
+|3,378<ref>{{Cite web|url=https://www.alexa.com/siteinfo/photobucket.com|title=Photobucket.com Traffic, Demographics and Competitors - Alexa|website=www.alexa.com|access-date=2019-02-11}}</ref>
+|-
+|[[Rediff.com|Rediff]]
+|Multilingual
+|524<ref>{{Cite web|url=https://www.alexa.com/siteinfo/rediff.com|title=Rediff.com Traffic, Demographics and Competitors - Alexa|website=www.alexa.com|access-date=2019-02-11}}</ref>
+|-
+|[[Sina Weibo]]
+|Mandarin
+|17<ref>{{Cite web|url=https://www.alexa.com/siteinfo/weibo.com|title=Weibo.com Traffic, Demographics and Competitors - Alexa|website=www.alexa.com|access-date=2019-02-11}}</ref>
+|-
+|[[Tencent Video]]/[[Tencent QQ]]
+|Mandarin
+|6<ref>{{Cite web|url=https://www.alexa.com/siteinfo/qq.com|title=Qq.com Traffic, Demographics and Competitors - Alexa|website=www.alexa.com|access-date=2019-02-15}}</ref>
+|-
+|[[Twitter]]
+|Multilingual
+|11<ref>{{Cite web|url=https://www.alexa.com/siteinfo/twitter.com|title=Twitter.com Traffic, Demographics and Competitors - Alexa|website=www.alexa.com|access-date=2019-02-11}}</ref>
+|-
+|[[VK (service)|VK]]
+|Multilingual
+|15<ref>{{Cite web|url=https://www.alexa.com/siteinfo/vk.com|title=Vk.com Traffic, Demographics and Competitors - Alexa|website=www.alexa.com|access-date=2019-02-11}}</ref>
+|-
+|[[Wikimedia Commons]]
+|Multilingual
+|279<ref>{{Cite web|url=https://www.alexa.com/siteinfo/wikimedia.org|title=Wikimedia.org Traffic, Demographics and Competitors - Alexa|website=www.alexa.com|access-date=2019-02-11}}</ref>
+|}
+
+=== Discontinued ===
+{| class="wikitable sortable" border="1"
+|+ Offline websites
+|-
+! scope="col" | Hoster
+! scope="col" | Language
+! scope="col" | Country
+! scope="col" class="unsortable" | Notes
+|-
+| [[Blip.tv]]  || English || {{flag|United States}} || Service ran from May 2005 to August 2015. Acquired by [[Maker Studios]] in August 2013.
+|-
+| [[Google Video]] || English || {{flag|United States}} || Service ran from January 2005 to August 2012.
+|-
+| [[HD share]] || English || {{flag|United States}} || Service ran from July 2008 to 2011. Focused on HD videos. Acquired by United Social Networks LLC in 2011.
+|-
+| [[MaYoMo]] || 11 languages || {{flag|The Netherlands}} || Service ran from October 2009 to 2013.
+|-
+| [[Megavideo]] || Cantonese & English || {{flag|Hong Kong}} || Service ran from March 2005 to January 2012. It got seized by the FBI for Copyright infringement on January 19, 2012.
+|-
+| [[Mevio]] || English || {{flag|United States}} || Service ran from October 2004 to May 2014.
+|-
+| [[MyVideo]] || German || {{flag|Romania}} -> {{flag|Germany}} || Service ran from 2006 to April 2016.
+|-
+| [[MUZU.TV]] || English || {{flag|Ireland}} || Service ran from July 2008 to October 2015. Music videos only.
+|-
+| [[Openfilm]] || French, German, Italian, Spanish & English || {{flag|United States}} || Service ran from June 2008 to August 2015.
+|-
+| [[Pixorial]] || English || {{flag|United States}} || Service ran from 2009 to July 2014. Acquired by LifeLogger Technologies Corp. in 2016.
+|-
+| [[Revver]] || English || {{flag|United States}} || Service ran from October 2005 to 2011. Acquired by LiveUniverse in 2008.
+|-
+| [[Sevenload]] || 12 languages || {{flag|Germany}} || Service ran from April 2006 to April 2014.
+|-
+| [[TroopTube]] || English || {{flag|United States}} || Service ran from at least 2008 to July 2011. US DOD Military OneSource communications platform.
+|-
+| [[Vessel (website)|Vessel]] || English || {{flag|United States}} || Service ran from January 2015 to October 2016. Acquired by [[Verizon]] in October 2016.
+|-
+| [[Videolog.tv|Videolog]] || Portuguese || {{flag|Brazil}} || Service ran from May 2004 to January 2015.
+|-
+| [[Vidme]] || English || {{flag|United States}} || Service ran from January 2014 to December 2017.<ref>{{cite web|url=https://medium.com/vidme/goodbye-for-now-120b40becafa|title=Goodbye for now}}</ref>
+|-
+| [[Vine (service)|Vine]] || 25 languages || {{flag|United States}} || Service ran from January 2013 to January 2017.
+|}
+
+== White-label providers ==
+[[White-label product|White-label providers]] sell the technology to various parties that allow them to create the services of the aforementioned "User Generated Video Sharing" websites with the client's brand. Just as [[Akamai Technologies|Akamai]] and other companies host and manage video/image/audio for many companies, these white-labels "host video content." Many of these companies also offer their own user-generated video sharing website both for commercial purposes and to show off their platform. Websites in this category include:
+* [[Dailymotion#Dailymotion Cloud|Dailymotion Cloud]]
+* [[VHX]]
+
+== Enterprise providers ==
+Listed here are video hosting providers exclusively serving businesses wanting to share video content internally with employees or externally with customers, partners, or prospects. Features may include limiting access to authenticated users, tracking of user actions, integration with [[single sign-on]] services and a lack of the advertisements normally present on public sites. Among sites in this category are:
+* [[Brightcove]]
+* [[Cambridge Imaging Systems]]
+* [[DaCast]]
+* [[Dailymotion#Dailymotion Cloud|Dailymotion Cloud]]
+* [[JW Player]]
+* [[Kaltura]]
+* [[Kewego]]
+* [[MediaCore]]
+* [[MetaCDN]]
+* [[Microsoft Stream]]
+* [[Ooyala]]
+* [[Qumu]]
+* [[thePlatform]]
+* [[Ustream]]
+* [[ViaStreaming]]
+* [[Viddler]]
+* [[Vidyard]]
+
+== Open source ==
+* [[GNU MediaGoblin]] (software)
+* [[Kaltura]]
+* [[PeerTube]]
+* [[Plumi]] (software to create video sharing sites)
+
+== Web-based video editing ==
+Web-based video editing sites generally offer the "user generated video sharing" website in addition to some form of editing application. Some of these applications simply allow the user to crop a video into a smaller clip. Other services have invested much time and effort into replicating the same functionality that has previously only been available via [[Windows Movie Maker]], [[iMovie]] and other client-side applications that run outside of a web page. Some of these applications are based in AJAX and others in Flash. Some of these websites may additionally offer downloadable editors; however, this is not a desktop- but a web-based video editor list. Websites in this category include:
+*[[Animoto]]
+*[[Clesh]]
+*[[Dailymotion]]
+*[[FORscene]]
+*[[Jaycut]] (No longer available for PC)
+*[[Magisto]]
+*[[Pixorial]]
+*[[WeVideo]]
+
+== See also ==
+* [[Comparison of video hosting services]]
+* [[List of educational video websites]]
+* [[List of Internet television providers]]
+* [[.video]]
+* [[Video sharing]]
+
+== References ==
+<references />
+
+[[Category:Video hosting| ]]
+[[Category:Social software|*video hosting services]]
+[[Category:Lists of websites|Video hosting]]
