@@ -1,0 +1,179 @@
+{{Use dmy dates|date=May 2012}}
+{{Infobox website
+| name                   = Launchpad
+| logo                   = Launchpad logo.png
+| screenshot             =[[File:Launchpad.net - Homepage screenshot.png|300px]]
+| caption                =
+| url                    = {{URL|https://launchpad.net}}
+| commercial             = Yes
+| type                   = Project Hosting Server
+| language               = English
+| registration           = Optional
+| owner                  = [[Canonical Ltd.]]
+| author                 = Canonical Ltd.
+| license                = [[GNU Affero General Public License]]
+| alexa                  = {{Decrease}} 5,068 ({{as of|2017|5|8|alt=May 2017}})<ref name="alexa">{{cite web|url= https://www.alexa.com/siteinfo/launchpad.net |title= Launchpad.net Site Info | publisher= [[Alexa Internet]] |accessdate= 2017-05-08 }}</ref>
+| launch date            = January 2004
+| current status         = Active
+| revenue                =
+| slogan                 =
+}}
+{{Infobox software
+| name                   = Launchpad Suite
+| logo                   = [[File:Launchpad logo.png|246px]]
+| screenshot             =
+| caption                =
+| collapsible            =
+| author                 =
+| developer              = Francis J. Lacoste and 52 others<ref>{{cite web|url=https://launchpad.net/~launchpad |title=Canonical Launchpad Engineering in Launchpad |publisher=Launchpad.net |date=15 June 2005 |accessdate=14 May 2012}}</ref>
+| released               = {{Start date and age|df=yes|2005|06|15}}
+| latest release version = 11.05<ref>https://launchpad.net/launchpad/+milestone/11.05</ref>
+| latest release date    = {{Start date and age|df=yes|2011|05|05}}
+| latest preview version = 
+| latest preview date    =
+| programming language   = [[Python (programming language)|Python]]
+| operating system       =
+| platform               =
+| size                   =
+| language               = English
+| status                 =
+| genre                  = Project Management
+| license                = [[GNU Affero General Public License]]
+| website                = <small>{{URL|https://launchpad.net/launchpad-project}}</small><!-- Size is intentionally reduced to maintain the integrity of the layout on some browsers. -->
+}}
+[[File:Mark-shuttleworth-launchpad-wiesbaden-big.jpg|thumb| [[Mark Shuttleworth]] with other [[Canonical Ltd.]] employees discussing Launchpad at a design [[Sprint (software development)|sprint]] in Germany]]
+
+'''Launchpad''' is a [[web application]] and [[website]] that allows users to develop and maintain software, particularly [[open-source software]]. It is developed and maintained by [[Canonical Ltd]].
+
+On 21 July 2009, the [[source code]] was released publicly under the [[GNU Affero General Public License]].<ref>{{cite web|url=http://www.ubuntu.com/news/canonical-open-sources-launchpad|title=Canonical releases source code for Launchpad|publisher=Canonical Ltd.|accessdate=21 July 2009|url-status=dead|archiveurl=https://web.archive.org/web/20110308073021/http://www.ubuntu.com/news/canonical-open-sources-launchpad|archivedate=8 March 2011|df=dmy-all}}</ref>
+{{As of|2018|06}}, the Launchpad repository hosts more than 40,000 projects. The domain ''launchpad.net'' attracted 1 million visitors by August 2009 according to a [[Compete.com]] survey.<ref>{{cite web|url=http://siteanalytics.compete.com/launchpad.net?metric=uv|title=launchpad attracts 1m visitors yearly |publisher=Compete.com |accessdate=1 August 2009}}</ref>
+
+==Components==
+It has several parts:
+* '''Answers''': a community support site and knowledge base.
+* '''Blueprints''': a system for tracking [[Specification (technical standard)|Specification]]s and new features.
+* '''Bugs''': a [[Bug tracking system|bug tracker]] that allows bugs to be tracked in multiple contexts (e.g. in an Ubuntu package, as an upstream, or in remote bug trackers).
+* '''Code''': source code hosting, with support for the [[Bazaar (software)|Bazaar]] and [[Git (software)|Git]]<ref>{{cite web
+|url=https://help.launchpad.net/Code/Git
+|title=Code/git
+|date=7 July 2015
+|accessdate=27 January 2016}}
+</ref> version control systems.
+* '''Translations''': a site for [[Language localisation|localising]] applications into different human [[language]]s.
+
+A significant but less visible component is '''Soyuz''', "the distribution management portion of Launchpad." Launchpad is currently primarily used in the development of [[Ubuntu (operating system)|Ubuntu]], an [[operating system]]. Launchpad uses the [[FOSS]] ([[free software|free]]/[[open source software|open source]]) [[Zope 3]] application server.
+
+==Users==
+Several of Canonical Ltd.'s own projects use Launchpad for development including [[Ubuntu (operating system)|Ubuntu]] and Bazaar. Development of Launchpad is itself managed in Launchpad.
+
+Other prominent projects using Launchpad for various aspects of managing their development include:
+* [[Drizzle (database server)|Drizzle]]
+* [[Inkscape]] (bug tracking)<ref>{{cite web
+|url=http://news.launchpad.net/general/inkscape-moving-to-launchpad
+|title=Inkscape moving to Launchpad!
+|date=21 November 2007
+|accessdate=9 September 2008}}</ref><ref>{{cite web
+|url=http://www.inkscape.org/archive.php?lang=en&year=2009&month=12
+|title=(Inkscape) Source code repository has moved to Launchpad
+|date=9 December 2009
+|accessdate=25 December 2009}}</ref><ref>{{cite web
+|url=https://inkscape.org/en/news/2017/06/10/inkscape-moves-gitlab/
+|title=Inkscape moves to GitLab
+|date=10 June 2017
+|accessdate=12 June 2017}}</ref>
+* [[JOSM]] (translations)
+* [[Linux Mint]] (bug tracking, blueprints, and translations)<ref>{{cite web|url=http://www.linuxmint.com/blog/?p=970 |title=Linuxmint.com |publisher=Linuxmint.com |date=22 July 2009 |accessdate=14 May 2012}}</ref><ref>{{cite web|url=http://distrowatch.com/weekly.php?issue=20090727#news |title=Distrowatch.com |publisher=Distrowatch.com |date= |accessdate=14 May 2012}}</ref>
+* [[GNU Mailman]]
+* [[MariaDB]]
+* [[MongoDB]]
+* [[MySQL]] (code hosting)<ref>{{cite web
+|last=Arnö
+|first=Kaj
+|url=http://blogs.mysql.com/kaj/2008/06/19/version-control-thanks-bitkeeper-welcome-bazaar/
+|title=Version Control: Thanks, BitKeeper - Welcome, Bazaar
+|date=19 June 2008
+|accessdate=19 June 2008
+}}</ref>
+* [[Nova (operating system)|Nova Linux]]
+* [[OpenERP]] and [[OpenObject]] till May 2014
+* [[OpenStack]]
+* [[Pinta (software)|Pinta]] (bug tracking and translations)
+* [[Upstart (software)|Upstart]]
+* [[elementary OS]]
+* [[Systers]]
+* [[Zope 3]] (bug tracking)<ref>{{cite pressrelease
+ |author      = Canonical Ltd.
+ |title       = Launchpad 1.0 Beta Released
+ |url         = http://www.ubuntu.com/news/LaunchpadRelease
+ |date        = 2 April 2007
+ |accessdate  = 20 June 2008
+ |url-status     = dead
+ |archiveurl  = https://web.archive.org/web/20080611041159/http://www.ubuntu.com/news/LaunchpadRelease
+ |archivedate = 11 June 2008
+ |df          = dmy-all
+}}</ref>
+
+==Transition to free software==
+Launchpad was initially criticized by the Jem Report and other members of the free software community for not being available under a free license, such as the [[GNU GPL]], despite its aims. In response, the developers stated that they aimed to eventually release it under a free software license, but that it could potentially take years.<ref name="developers-open-sourcing">{{
+cite news
+|url=https://launchpad.net/faq
+|publisher=Canonical
+|title=Launchpad Frequently Asked Questions
+|date=5 August 2006
+}}</ref>  On 9 July 2007, [[Canonical Ltd.]] released [[Storm (software)|Storm]], the first Launchpad component made available under a free software license.<ref name="storm-open-source">{{cite web
+ |url         = http://www.ubuntu.com/news/storm-python-orm-open-sourced
+ |title       = Canonical Releases Storm as Open Source
+ |date        = 10 July 2007
+ |url-status     = dead
+ |archiveurl  = https://web.archive.org/web/20071126071222/http://www.ubuntu.com/news/storm-python-orm-open-sourced
+ |archivedate = 26 November 2007
+ |df          = dmy-all
+}}</ref>
+
+Founder [[Mark Shuttleworth]]'s responded to this criticism saying "we are all actively working on making Launchpad open source" adding that the funding the salaries of Launchpad's developers to be higher priority, and claiming immediate release would result multiple [[Federation (information technology)|unfederated]] instances of Launchpad.<ref name="mark">{{cite web
+|url=https://bugs.launchpad.net/launchpad/+bug/50699/comments/10
+|title=Launchpad should be free software (free as in freedom)
+|date=18 April 2007
+}}</ref>  However, this still left some members of the [[open-source movement]] dissatisfied.<ref name="jem-report">{{cite web
+ |url         = http://www.thejemreport.com/mambo/content/view/325
+ |title       = Ubuntu is built with proprietary software
+ |date        = 10 July 2007
+ |url-status     = dead
+ |archiveurl  = https://web.archive.org/web/20080724071136/http://www.thejemreport.com/mambo/content/view/325/
+ |archivedate = 24 July 2008
+ |df          = dmy-all
+}}</ref> On 22 July 2008, Mark Shuttleworth announced at [[O'Reilly Open Source Convention|OSCON]] that the complete source code would be released within the next twelve months.<ref name="open-source-announcement">{{cite web
+|url=https://www.phoronix.com/scan.php?page=news_item&px=NjYwOA
+|title=Launchpad Source-Code Within 12 Months
+|date=22 July 2008
+}}</ref>
+
+On 19 December 2008, [[Canonical Ltd.]] released the Launchpad component "lazr.config" and "lazr.delegates" under version 3 of the [[GNU Lesser General Public License|GNU LGPL]].<ref>{{cite web|url=http://pypi.python.org/pypi/lazr.delegates |title=lazr.delegates 1.0 |publisher=Pypi.python.org |date= |accessdate=14 May 2012}}</ref><ref>{{cite web|url=http://pypi.python.org/pypi/lazr.config |title=lazr.config 1.0 |publisher=Pypi.python.org |date= |accessdate=14 May 2012}}</ref>
+
+An open [[API]] is currently{{When|date=February 2011}} in beta testing, which will allow programs to interact with the website. Calls for an open API to be released were aided by projects like Leonov that resorted to [[Screenscraping|screen scraping]] to get data from Launchpad.
+
+In December 2008, Canonical announced that the source code to the Launchpad website would be released under a free software license by 21 July 2009.<ref>{{cite web|author= |url=https://www.youtube.com/watch?v=oRa0fZTu-ms |title=Youtube - UDS Jaunty - Graham Binns |publisher=Uk.youtube.com |date=9 December 2008 |accessdate=14 May 2012}}</ref><ref name="opensourcing launchpad">[https://dev.launchpad.net/OpenSourcing Dev.launchpad.net], OpenSourcing</ref> It was also announced that two large components of Launchpad, Soyuz (which is responsible for the build system, package management and Ubuntu package publishing) and Codehosting, would not be released under a free software license.<ref name="blog-how">[http://blog.launchpad.net/general/how-we-are-open-sourcing-launchpad Blog.launchpad.net], "How we are open sourcing launchpad"</ref>  Later, the specific date was changed to a more general timeframe of July/August 2009.<ref>{{cite web|url=https://dev.launchpad.net/OpenSourcing|title=Open Sourcing Launchpad|publisher=Canonical Ltd.|accessdate=4 July 2009|quote=The process should be completed in July / August 2009.}}</ref><ref>{{cite web|url=http://www.ubuntu.com/news/canonical-open-sources-launchpad|title=Canonical releases source code for Launchpad|publisher=Canonical Ltd.|accessdate=21 July 2009|quote=Canonical, the founder of the Ubuntu project, announced today that it has open-sourced the code that runs Launchpad, the software development and collaboration platform used by tens of thousands of developers.|url-status=dead|archiveurl=https://web.archive.org/web/20110308073021/http://www.ubuntu.com/news/canonical-open-sources-launchpad|archivedate=8 March 2011|df=dmy-all}}</ref> However, on 21 July 2009, the software was released under the [[Affero General Public License|AGPLv3]] (a fully free license specifically for web services),<ref>{{cite web|url=https://dev.launchpad.net/LaunchpadLicense |title=Launchpad License |publisher=Dev.launchpad.net |date=25 January 2010 |accessdate=14 May 2012}}</ref> including the two components (Codehosting and Soyuz) that were initially planned to remain proprietary.<ref>{{cite web|url=http://blog.launchpad.net/general/launchpad-is-now-open-source |title=Launchpad is now open source |publisher=Blog.launchpad.net |date=21 July 2009 |accessdate=14 May 2012}}</ref>
+
+==See also==
+{{Portal|Free and open-source software}}
+* [[Comparison of open source software hosting facilities]]
+* [[Personal Package Archive]] (PPA)
+
+{{clear}}
+
+==References==
+{{Reflist|30em}}
+
+==External links==
+* {{Official website|https://launchpad.net/}}
+
+{{Bug tracking systems}}
+{{Ubuntu}}
+
+{{DEFAULTSORT:Launchpad (Website)}}
+[[Category:Canonical (company)]]
+[[Category:Free software websites]]
+[[Category:Internet services supporting OpenID]]
+[[Category:Open-source software hosting facilities]]
+[[Category:Project hosting websites]]
+[[Category:Software using the GNU AGPL license]]
