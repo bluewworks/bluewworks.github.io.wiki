@@ -1,0 +1,65 @@
+{{Infobox website
+| name = LinkedIn SlideShare
+| type = [[Slide hosting service]]
+| logo = LinkedIn slideshare logo.png
+| screenshot = Slideshare preview.png
+| language = [[Multilingual]](5)
+| launch_date = {{start date and age|2006|10|4|df=yes}}
+| collapsible = yes
+| collapsetext = Screenshot
+| area_served = Worldwide
+| founder = [[Rashmi Sinha]]
+| url = {{URL|www.slideshare.net}}
+| alexa = {{steady}} 165 ({{as of|2019|3|19}})<ref name="alexa">{{cite web|url= https://www.alexa.com/siteinfo/slideshare.net | publisher= [[Alexa Internet]] |title=Slideshare.net Traffic, Demographics and Competitors - Alexa |accessdate= 2019-03-19 }}</ref> <!-- Updated monthly by LkolblyBot --> 
+| owner = [[Microsoft|Microsoft Corporation]]
+| parent = [[LinkedIn]]
+| registration = Optional
+| industry = [[Internet]]
+| num_users = {{Up}} 70 million
+| current_status = Active
+}}
+
+'''LinkedIn SlideShare''' is an American [[slide hosting service|hosting service]] for professional content including presentations, infographics, documents, and videos. Users can upload files privately or publicly in [[Microsoft PowerPoint|PowerPoint]], [[Microsoft Word|Word]], [[PDF]], or [[OpenDocument]] format<ref>{{Cite web |url=https://www.linkedin.com/help/slideshare/answer/53682/supported-formats-and-size-limits-for-uploads-to-slideshare?lang=en |title=Supported Formats and Size Limits for Uploads to SlideShare {{!}} SlideShare Help|website=www.linkedin.com|language=en|access-date=2018-06-03}}</ref>. Content can then be viewed on the site itself, on hand held devices or [[Compound document|embedded]] on other sites.<ref>{{cite book |last=Bell |first=Gavin |title=Building Social Web Applications |publisher=[[O'Reilly Media]] |isbn=978-0-596-51875-2}}</ref> Launched on October 4, 2006, the website is considered to be similar to [[YouTube]], but for slideshows. It was acquired by LinkedIn in 2012.<ref>{{cite web |url=https://techcrunch.com/2006/10/04/introducing-slideshare-power-point-downlod/ |title=Introducing SlideShare: Power Point + YouTube |work=[[TechCrunch]] |year=2006}}</ref> The website was originally meant to be used for businesses to share slides among employees more easily, but it also has expanded to become a host of many slides that are uploaded merely to entertain.<ref>{{cite web |url=http://www.siliconbeat.com/2009/10/06/the-rise-of-slideshare-and-how-corporate-presentations-became-entertainment/ |title=The Rise Of SlideShare And How Corporate Presentations Became Entertainment |work=siliconbeat.com}}</ref> Although the website is primarily a slide hosting service, it also supports documents, PDFs, videos and [[webinars]].<ref>{{cite web |url=http://www.slideshare.net/about |title=SlideShare |work=slideshare.net}}</ref> SlideShare also provides users the ability to rate, comment on, and share the uploaded content.
+
+The website gets an estimated 80 million [[unique visitors]] a month,<ref>{{cite web |url=https://www.google.com/adplanner/planning/site_profile#siteDetails?identifier=SlideShare.net&geo=001&trait_type=1&lp=true |archive-url=https://web.archive.org/web/20101010001626/https://www.google.com/adplanner/planning/site_profile |dead-url=yes |archive-date=2010-10-10 |title=Domain: Slideshare.net |work=Click}}</ref><ref>{{Cite web |url=https://www.slideshare.net/about |title=About Us |website=www.slideshare.net |language=en |access-date=2018-04-06}}</ref> and has about 38 million registered users.<ref> Aeroleads. "[https://aeroleads.com/blog/how-generate-leads-slideshare/ How to Generate Leads from SlideShare]." Oct 09, 2017. Retrieved Apr 20, 2018. </ref> SlideShare's biggest competitors include [[Zoho.com]], [[Scribd.com]], [[Issuu]] and [[edocr]]. Some of the notable users of SlideShare include The [[White House]], [[NASA]], [[World Economic Forum]], [[State of Utah]], [[O'Reilly Media]], [[Hewlett Packard]] and [[IBM]].
+
+==History==
+SlideShare was officially launched on October 4, 2006. [[Rashmi Sinha]], the [[CEO]] and [[co-founder]] of SlideShare is responsible for partnerships and product strategy. She was named amongst the world's Top 10 Women Influencers in Web 2.0 by [[FastCompany]].<ref>{{cite web |url=http://www.fastcompany.com/articles/2008/11/influential-women-web.html |title=Most Influential Women in Web 2.0 |publisher=[[FastCompany]] |deadurl=yes |archiveurl=https://web.archive.org/web/20101205023219/http://www.fastcompany.com/articles/2008/11/influential-women-web.html |archivedate=2010-12-05 |df=}}</ref> Jonathan Boutelle <ref name="SlideShare secures 3 million">{{cite web |url=http://www.jonathanboutelle.com/ |title=Jon @ SlideShare}}</ref> is the [[Chief technology officer|CTO]] of SlideShare and came up with the initial idea behind the website. He wrote the first version of the site. 
+
+On May 3, 2012, SlideShare announced<ref>{{cite web |author=Kit Seeborg |url=http://blog.slideshare.net/2012/05/03/linkedin-acquires-slideshare/ |title=SlideShare and LinkedIn sitting in a tree… &#124; SlideShare Blog |publisher=Blog.slideshare.net |date= |accessdate=2013-02-18}}</ref> that it was to be acquired by [[LinkedIn]]. It is reported that the deal was $118.75 million.<ref>{{cite web |author=Jay Yarow |url=http://www.businessinsider.com/linkedin-is-buying-slideshare-2012-5?op=1 |title=LinkedIn Is Buying SlideShare For $119 Million |publisher=Business Insider |date=2012-05-03 |accessdate=2013-02-18}}</ref>
+
+In December 2013, SlideShare revamped its site offering more of a visual spin on the homepage, including larger images.
+
+In October 2017, SlideShare removed the possibility of "Reupload" (against the protest of the community).<ref>{{cite web |url=https://www.slideshare.net/dolaneconslide/bring-back-reupload/ |title=Bring back reupload}}</ref>
+
+=== Slidecast ===
+{{Primary sources|section|date=February 2019}}
+On July 24th, 2007 Slideshare introduced a format called "[[Slidecast|SlideCast]]" 
+<ref name="slidecast">{{cite web |url=http://blog.slideshare.net/2007/07/24/audio-slides-slidecasting/ |archive-url=https://web.archive.org/web/20071227114736/http://blog.slideshare.net/2007/07/24/audio-slides-slidecasting/ |title=Audio + Slides = SlideCasting! |author=jon (Jonathan Boutelle) |publisher=SlideShare |archive-date=2007-12-27 |date=2007-07-24 |quote=I can say without exaggeration that this was the hardest technical and design task we’ve taken on so far with slideshare}}</ref><ref name="boutelle-slidecast">{{cite web |url=https://www.jonathanboutelle.com/mt/archives/2007/07/slidecasting_th.html |archive-url=https://web.archive.org/web/20071020052206/http://www.jonathanboutelle.com/mt/archives/2007/07/slidecasting_th.html |title=SlideCasting: The SlideCast |author=Jonathan Boutelle |archive-date=2007-10-20 |date=2007-07-31 |quote=make web multimedia using only a ppt file and an mp3}}</ref><ref name="kaye-slidecast">{{cite web |url=https://blogarithms.com/index.php/archives/2007/07/31/slidecasting-lives/ |archive-url=https://web.archive.org/web/20071011033631/http://blogarithms.com/index.php/archives/2007/07/31/slidecasting-lives/ |title=SlideCasting Lives! |author=Doug Kaye |archive-date=2007-10-11 |date=2007-07-31}}</ref>
+to "make web multimedia using only a ppt file and an mp3".<ref name="boutelle-slidecast"/>
+According to Boutelle, the word slidecast is a [[portmanteau]] of "[[Slideshow|Slide show]]" and "[[podcasting]]".<ref name="slidecast"/>
+
+Slidecasts was used with the "[[Adobe Flash|Flash]] rich internet application" that was built at Slideshare.<ref name="slidecast"/> It allowed users with uploaded [[Powerpoint]], [[Keynote]] or [[PDF]] presentations to synchronize them to [[mp3]] audio.<ref name="kaye-slidecast"/> The audio synchronization process could be started using the editor's "Edit slidecast" link. The application was said to be "the hardest technical and design task" Slideshare has taken on, as of 2007.<ref name="slidecast"/>
+
+On February 7, 2014, less than a year after its acquisition by LinkedIn Corporation, Slideshare announced that Slidecast will be shut down on April 30, 2014.<ref name="sinha-slidecast">{{cite web |url=https://blog.slideshare.net/2014/02/07/slidecasts-to-be-discontinued/ |date=2014-02-07 |archive-url=https://web.archive.org/web/20140305071437/http://blog.slideshare.net/2014/02/07/slidecasts-to-be-discontinued/ |archive-date=2014-03-05 |title=Slidecasts to be Discontiuned |author=Rashmi Sinha}}</ref>
+
+==Zipcasts==
+In February 2011 SlideShare added a feature called Zipcasts.<ref>{{cite web |url=http://blog.slideshare.net/2011/02/16/announcing-zipcast-changing-the-way-the-world-conducts-web-meetings/ |title=Zipcast – changing the way the world conducts web meetings |publisher=SlideShare}}</ref> A Zipcast is a social web conferencing system that allows presenters to broadcast an audio/video feed while driving the presentation through the Internet. Zipcasts also allows users to communicate during the presentation via an inbuilt chat function.
+
+Zipcasts do not currently support screen sharing with the presenter, a feature available in competing paid services like [[WebEx]] and [[GoToMeeting]]. Additionally, presenters using Zipcasts are not able to control the flow of a presentation allowing viewers to navigate back and forth through the slides themselves.
+
+==See also==
+* [[Slidecasting]]
+
+==References==
+{{Reflist}}
+
+== External links ==
+{{Wikidata property|P4016}}
+* {{Official website}}
+* {{Crunchbase}}
+
+{{LinkedIn navbox}}
+{{Presentation software}}
+
+[[Category:LinkedIn]]
