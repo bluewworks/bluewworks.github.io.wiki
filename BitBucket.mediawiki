@@ -1,0 +1,135 @@
+{{short description|Web-based hosting service for software development projects}}
+{{distinguish|text=the computer jargon term [[Bit bucket]]}}
+{{About|the web-based service|the self-hosted version|Bitbucket Server (software)}}
+{{Infobox website
+| logo           = BitBucket_SVG_Logo.svg
+| logo_size      = 250px
+| url            = {{url|https://bitbucket.org/}}
+| programming language = [[Python (programming_language)|Python]]
+| commercial     = Yes
+| type           = Collaborative [[version control]]
+| registration   = Required with optional [[OpenID]]
+| language       = [[English language|English]], [[German language|German]], [[Russian language|Russian]], [[French language|French]], [[Simplified Chinese]], [[Spanish language|Spanish]], [[Hindi language|Hindi]], [[Japanese language|Japanese]], [[Portuguese language|Portuguese]]
+| owner          = [[Atlassian]]
+| author         = Jesper Noehr
+| alexa = {{increase}} 668 ({{as of|2017|06|23|alt=June 2017}})<ref>{{cite web|url=https://www.alexa.com/siteinfo/bitbucket.org|title=Bitbucket.org Alexa Ranking | publisher=Alexa Internet|accessdate=2017-06-23}}</ref>
+| name           = Bitbucket
+| logocaption    = Bitbucket Logo
+| current status = Online
+| launch date    = {{start date and age|2008}}
+}}
+'''Bitbucket''' is a  web-based [[version control]] [[Repository (version control)|repository]] [[Shared web hosting service|hosting service]] owned by [[Atlassian]], for [[source code]] and development projects that use either [[Mercurial]] (since launch till June 1, 2020<ref name="sunsetting-mercurial">{{cite web |last1=Chan |first1=Denise |title=Sunsetting Mercurial support in Bitbucket |url=https://bitbucket.org/blog/sunsetting-mercurial-support-in-bitbucket|website=Bitbucket |accessdate=29 August 2019 |date=20 August 2019}}</ref>) or [[Git (software)|Git]] (since October 2011<ref>{{cite web|url=https://blog.bitbucket.org/2011/10/03/bitbucket-now-rocks-git/|title=Bitbucket now rocks Git|date=3 October 2011|accessdate=17 June 2014}}</ref>) [[revision control]] systems. Bitbucket offers both commercial plans and free accounts. It offers free accounts with an unlimited number of private repositories (which can have up to five users in the case of free accounts) {{as of|2010|9|lc=1}}. Bitbucket integrates with other Atlassian software like [[Jira (software)|Jira]], [[HipChat]], [[Confluence (software)|Confluence]] and [[Bamboo (software)|Bamboo]].
+
+It is similar to [[GitHub]], which primarily uses [[Git (software)|Git]]. Bitbucket has traditionally marketed its services to professional developers with private [[proprietary software]] code, especially since being acquired by Atlassian in 2010.<ref>{{cite web|url=https://www.business2community.com/business-innovation/bitbucket-vs-github-best-version-control-software-business-01623901#Gdvujvclq5Ao2X0X.97|title=Bitbucket vs. GitHub: The Best Version Control Software for Business?|publisher=}}</ref> In February 2017, Bitbucket announced it had reached 6 million developers and 1 million teams on its platform.<ref>{{cite web|url=https://blog.bitbucket.org/2016/09/07/bitbucket-cloud-5-million-developers-900000-teams/|title=Bitbucket Cloud: 5 million developers and 900,000 teams|date=7 September 2016|website=Bitbucket}}</ref> In April 2019 Atlassian announced that Bitbucket reached 10 million registered users and over 28 million repositories.<ref>{{cite web|url=https://bitbucket.org/blog/celebrating-10-million-bitbucket-cloud-registered-users|title=Celebrating 10 million Bitbucket Cloud registered users|date=17 April 2019|website=Bitbucket}}</ref>
+
+Bitbucket has three deployment models: Cloud, Bitbucket Server, and Data Center.
+
+== Services ==
+=== Bitbucket Cloud ===
+Bitbucket Cloud (previously known as Bitbucket) is written in [[Python (programming language)|Python]] using the [[Django (web framework)|Django]] [[web framework]].<ref>{{cite web|url=https://code.djangoproject.com/wiki/DjangoSuccessStoryBitbucket|title=Django Success Story Bitbucket|date=8 June 2008|accessdate=27 March 2011|url-status=dead|archiveurl=https://web.archive.org/web/20110317200833/http://code.djangoproject.com/wiki/DjangoSuccessStoryBitbucket|archivedate=17 March 2011|df=dmy-all}}</ref>
+
+=== Scope ===
+Bitbucket is mostly used for code and [[code review]]. Bitbucket supports the following features: 
+* Pull requests with code review and comments<ref>{{cite web|url=https://confluence.atlassian.com/bitbucket/work-with-pull-requests-223220593.html|title=Work with pull requests - Atlassian Documentation|website=confluence.atlassian.com}}</ref>
+* Bitbucket Pipelines<ref>{{cite web|url=https://confluence.atlassian.com/bitbucket/bitbucket-pipelines-792496469.html|title=Build, test and deploy with Pipelines - Atlassian Documentation|website=confluence.atlassian.com}}</ref>
+* 2 step verification and required two step verification<ref>{{cite web|url=https://confluence.atlassian.com/bitbucket/two-step-verification-777023203.html|title=Two-step verification - Atlassian Documentation|website=confluence.atlassian.com}}</ref><ref name="infoq.com">{{cite web|url=https://www.infoq.com/news/2017/02/bitbucket-improves-security|title=Bitbucket Introduces Required Two-Factor Authentication and IP Whitelisting|website=InfoQ}}</ref>
+* IP whitelisting<ref name="infoq.com"/>
+* Merge Checks<ref>{{cite web|url=https://confluence.atlassian.com/bitbucket/merge-checks-856691474.html|title=Suggest or require checks before a merge - Atlassian Documentation|website=confluence.atlassian.com}}</ref>
+* Code search (Alpha)<ref>{{cite web|url=https://confluence.atlassian.com/bitbucket/code-search-in-bitbucket-873876782.html|title=Code search in Bitbucket - Atlassian Documentation|website=confluence.atlassian.com}}</ref>
+* Git Large File Storage (LFS)<ref name="infoq.com1">{{cite web|url=https://www.infoq.com/news/2016/07/bitbucket-git-lfs|title=Bitbucket Cloud Adds Beta Support for Git Large File Storage|website=InfoQ}}</ref>
+* Documentation, including automatically rendered README files in a variety of Markdown-like file formats
+* Issue tracking<ref>{{cite web|url=https://confluence.atlassian.com/bitbucket/use-the-issue-tracker-221449750.html|title=Use the issue tracker - Atlassian Documentation|website=confluence.atlassian.com}}</ref>
+* Wikis<ref>{{cite web|url=https://confluence.atlassian.com/bitbucket/use-a-wiki-221449748.html|title=Use a wiki - Atlassian Documentation|website=confluence.atlassian.com}}</ref>
+* Static sites hosted on Bitbucket Cloud: Static websites have the bitbucket.io domain in their URL<ref>{{cite web|url=https://confluence.atlassian.com/bitbucket/publishing-a-website-on-bitbucket-cloud-221449776.html|title=Publishing a Website on Bitbucket Cloud - Atlassian Documentation|website=confluence.atlassian.com}}</ref>
+* Add-ons and integrations<ref>{{cite web|url=https://confluence.atlassian.com/bitbucket/bitbucket-cloud-add-ons-780871938.html|title=Bitbucket Cloud add-ons - Atlassian Documentation|website=confluence.atlassian.com}}</ref>
+* REST APIs to build third party applications which can use any development language<ref>{{cite web|url=https://confluence.atlassian.com/bitbucket/use-the-bitbucket-cloud-rest-apis-222724129.html|title=Use the Bitbucket Cloud REST APIs - Atlassian Documentation|website=confluence.atlassian.com}}</ref>
+* Snippets that allow developers to share code segments or files<ref name="atlassian.com">{{cite web|url=https://confluence.atlassian.com/bitbucket/snippets-719095082.html|title=Snippets - Atlassian Documentation|website=confluence.atlassian.com}}</ref>
+* Smart Mirroring<ref>{{cite web|url=https://confluence.atlassian.com/bitbucket/smart-mirroring-for-bitbucket-cloud-838427434.html|title=Smart Mirroring for Bitbucket Cloud - Atlassian Documentation|website=confluence.atlassian.com}}</ref>
+
+===Bitbucket Server===
+{{Infobox software
+| name = Bitbucket Server
+| logo = 
+| logo_size = 150px
+| logo caption = Bitbucket Server logo
+| screenshot = [[File:Bitbucket_UI.png|200px]]
+| developer = [[Atlassian|Atlassian, Inc.]]
+| released = 2012
+| latest release version = 6.2
+| latest release date = {{release date and age|2019|04|09}}
+| latest preview version = 
+| latest preview date = 
+| programming language = [[Java (programming language)|Java]]
+| operating_system = [[Cross-platform#Platform-independent software|Platform-independent]]
+| genre = [[distributed revision control]]<br>[[revision control]]
+| license = [[Proprietary software|Proprietary]], free for use by official non-profit organizations, charities, and open-source projects, but not governmental, academic or religious organizations<ref>{{cite web |author=Atlassian |url=http://www.atlassian.com/software/views/open-source-license-request |title=ATLASSIAN – Open Source Project License Request |publisher=Atlassian.com |accessdate=9 November 2012}}</ref><ref>{{cite web |author=Atlassian |url=http://www.atlassian.com/software/views/community-license-request |title=ATLASSIAN – Community License Request |publisher=Atlassian.com |accessdate=9 November 2012}}</ref>
+| website = {{URL|https://www.atlassian.com/software/bitbucket/server}}
+}}
+'''Bitbucket Server''' (formerly known as '''Stash'''<ref>{{Cite web|url=https://confluence.atlassian.com/bitbucketserver/bitbucket-rebrand-faq-779298912.html|title=Bitbucket rebrand FAQ - Atlassian Documentation|website=confluence.atlassian.com|access-date=2016-12-22}}</ref>) is a combination [[Git]] server and web interface product written in [[Java (programming language)|Java]] and built with [[Apache Maven]].<ref>{{Cite web|url=https://developer.atlassian.com/server/bitbucket/how-tos/building-bitbucket-server-from-source-code/|title= Building Bitbucket Server from Source Code |website= developer.atlassian.com |access-date=2018-09-11}}</ref> It allows users to do basic Git operations (such as [[Code review|reviewing]] or merging code, similar to [[GitHub]]) while controlling read and write access to the code. It also provides integration with other [[Atlassian]] tools.<ref>{{Cite web|url=https://www.atlassian.com/software/bitbucket/server|title=Stash is now Bitbucket Server {{!}} Atlassian|last=Atlassian|website=Atlassian|access-date=2016-12-22}}</ref>
+ 
+Bitbucket Server is a [[commercial software]] product that can be [[licensed]] for running on-premises.<ref name=license>{{cite web|accessdate=10 July 2011|title=Stash: Licensing and Pricing|url=https://www.atlassian.com/licensing/stash|publisher=Atlassian|archive-url=https://web.archive.org/web/20120509214751/http://www.atlassian.com/licensing/stash/|archive-date=9 May 2012|url-status=dead}}</ref> Atlassian provides Bitbucket Server for free to [[Open-source software|open source]] projects meeting certain criteria, and to organizations that are non-profit, non-government, non-academic, non-commercial, non-political, and secular. For academic and commercial customers, the full source code is available under a developer source license.<ref name=license/>
+
+==Pricing plans==
+Bitbucket Cloud announced it is moving to a per-user pricing plan in early 2017 with 3 tiers: Free, Standard and Premium. The free plan is free for up to 5 users with unlimited private repositories. The Standard Plan is $2/user/month starting at $10 per month and the Premium Plan is $5/user/month with extra administrative features IP Whitelisting, Mirroring, Merge checks, and required 2-step verification.<ref>{{cite web|url=https://bitbucket.org/product/pricing/upcoming|title=Pricing - Bitbucket|first=|last=Atlassian|website=Bitbucket}}</ref>
+
+Until this pricing plan launches, Bitbucket offers multiple paid plans that allow repository owners to have more users in their account. Free private repositories are limited to five users. By upgrading to a paid plan for a monthly fee, more users can access the repository: 10 users for $10 a month (€9 a month), 25 users for $25 a month (€22.50 a month), 50 users for $50 a month (€45 a month), 100 users for $100 a month (€90 a month) and unlimited users for $200 a month (€180 a month).
+
+Bitbucket also hosts free public repositories<ref>
+[https://bitbucket.org/plans "Pricing for Git and Mercurial repo hosting for Bitbucket by Atlassian"].
+</ref>
+and public wikis.
+
+Users on a free plan can have unlimited public and private repositories. There is no limit to how many users can edit/read public repositories, private repositories, however, are limited to 5 users which can be increased by choosing a paid plan.
+
+Bitbucket is free for students and teachers if they sign up with an academic email address. Academic users get unlimited academic collaborators.<ref>{{cite web|url=https://confluence.atlassian.com/bitbucket/what-are-the-guidelines-for-academic-licenses-296094528.html|title=What are the guidelines for academic licenses? - Atlassian Documentation|website=confluence.atlassian.com}}</ref>
+
+Bitbucket is free for open source licenses if it is licensed under a license approved by the [[Open Source Initiative]], the project source code is available for download and the open-source project has a publicly accessible website.<ref>{{cite web|url=https://www.atlassian.com/software/views/open-source-license-request|title=Open Source License Request - Atlassian|website=Atlassian}}</ref>
+
+== History ==
+Bitbucket was previously an independent [[startup company|startup]], founded by Jesper Nøhr. On 29 September 2010, Bitbucket was acquired by [[Atlassian]].<ref name="itwire">{{cite web|url=https://www.itwire.com/it-industry-news/strategy/42202-atlassian-snatches-bitbucket|title=Atlassian snatches Bitbucket|date=30 September 2010|accessdate=30 September 2010|author=Jenna Pitcher|work=ITWire}}</ref>
+Initially, Bitbucket only offered hosting support for [[Mercurial]] projects. On 3 October 2011, Bitbucket officially announced support for [[Git (software)|Git]] hosting.<ref name="bb-git">{{cite web|url=https://blog.bitbucket.org/2011/10/03/bitbucket-now-rocks-git|title=Bitbucket now rocks Git|date=3 October 2011|accessdate=18 October 2011|work=Bitbucket official blog}}</ref>
+
+In March 2015, Snippets was launched, which provides a way to share code snippets with oneself or others.<ref>{{cite web|url=https://blog.bitbucket.org/2015/03/18/snippets-for-teams-are-here-with-a-rich-set-of-apis/|title=Snippets for teams are here with a rich set of APIs|date=18 March 2015|website=Bitbucket}}</ref><ref name="atlassian.com"/>
+
+In September 2015, Atlassian renamed their [[Stash (software)|Stash]] product to Bitbucket Server.<ref>{{cite web|url=https://www.atlassian.com/software/bitbucket/server|title=Stash is now Bitbucket Server - Atlassian|first=|last=Atlassian|website=Atlassian}}</ref>
+
+In July 2016, Bitbucket added support for Git Large File Storage (LFS).<ref name="infoq.com1"/>
+
+In October 2016, Bitbucket launched Bitbucket Pipelines - a continuous delivery service in Bitbucket's UI that lets users build, test and deploy their code.<ref>{{cite web|url=https://blog.bitbucket.org/2016/10/25/bitbucket-pipelines-now-generally-available/|title=Bitbucket Pipelines is now generally available|date=25 October 2016|website=Bitbucket}}</ref>
+
+In February 2017, Bitbucket launched IP whitelisting so users can block their private content by IP.<ref name="infoq.com"/>
+
+In August 2019, Bitbucket published plans to shutdown support of Mercurial repositories on June 1, 2020<ref name="sunsetting-mercurial"/>.  This plan includes removing all traces of Mercurial from the Bitbucket API and permanently deleting all Mercurial repositories, both public and private, from Bitbucket.
+
+== Logo ==
+The original symbol on the sticker of the bucket is the [[Mercury (element)|alchemical]] and [[Mercury (planet)|planetary]] symbol for Mercury, and refers to Bitbucket hosting [[Mercurial]] repositories. The contents of the blue bucket are mercury metal.
+
+When Bitbucket announced Git support, the sticker icon switched to be the primary logo of [[Atlassian]].
+
+==See also==
+* [[Atlassian]]
+* [[Comparison of source code hosting facilities]]
+* [[Distributed revision control]]
+* [[Git (software)]]
+* [[GitHub]]
+* [[Gitea]]
+* [[GitLab]]
+* [[Revision control]]
+
+==References==
+{{Reflist}}
+
+==External links==
+* {{official website|https://bitbucket.org/}}
+* [https://atlassian.com Atlassian]
+{{Use dmy dates|date=February 2011}}
+
+{{Bug tracking systems}}
+{{Version control software}}
+
+[[Category:Project hosting websites]]
+[[Category:Project management software]]
+[[Category:Computing websites]]
+[[Category:Version control]]
+[[Category:Atlassian products]]
+[[Category:Open-source software hosting facilities]]
